@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iit"
+version = "0.1.0"
+description = "Item Interpretation Theory: validating natural-language score interpretations with language models"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Hotaka Maeda" }]
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas"]
+
+[project.optional-dependencies]
+local = ["torch", "transformers>=4.56", "accelerate", "bitsandbytes", "sentencepiece", "protobuf"]
+api = ["openai>=1.0"]
+bertscore = ["bert-score", "huggingface_hub"]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["iit*"]

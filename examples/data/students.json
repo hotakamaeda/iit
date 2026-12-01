@@ -1,0 +1,4762 @@
+{
+  "S01": {
+    "Theta": 0.8659,
+    "Theta_G4": 1.5596,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S02": {
+    "Theta": 0.4451,
+    "Theta_G4": 0.2525,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S03": {
+    "Theta": -0.2314,
+    "Theta_G4": -0.2824,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S04": {
+    "Theta": 1.4887,
+    "Theta_G4": 1.9142,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S05": {
+    "Theta": -0.6353,
+    "Theta_G4": 0.7435,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S06": {
+    "Theta": 0.3943,
+    "Theta_G4": 0.6155,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S07": {
+    "Theta": -2.0284,
+    "Theta_G4": -1.9172,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S08": {
+    "Theta": -0.3552,
+    "Theta_G4": 0.6077,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S09": {
+    "Theta": -1.0582,
+    "Theta_G4": -0.5685,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S10": {
+    "Theta": -0.9223,
+    "Theta_G4": -0.1378,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S11": {
+    "Theta": 0.8719,
+    "Theta_G4": 0.5047,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S12": {
+    "Theta": -0.2142,
+    "Theta_G4": 1.5244,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S13": {
+    "Theta": 1.0893,
+    "Theta_G4": 1.8857,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S14": {
+    "Theta": 0.8872,
+    "Theta_G4": 0.9927,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S15": {
+    "Theta": 0.6582,
+    "Theta_G4": 1.3092,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S16": {
+    "Theta": 0.1304,
+    "Theta_G4": 0.6025,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S17": {
+    "Theta": 1.4815,
+    "Theta_G4": 1.5114,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S18": {
+    "Theta": 0.5349,
+    "Theta_G4": 1.5398,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S19": {
+    "Theta": -2.2399,
+    "Theta_G4": -2.0832,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S20": {
+    "Theta": -1.6169,
+    "Theta_G4": -0.5244,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S21": {
+    "Theta": -0.5549,
+    "Theta_G4": -0.4612,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S22": {
+    "Theta": 0.2848,
+    "Theta_G4": 1.4333,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S23": {
+    "Theta": -0.2986,
+    "Theta_G4": 0.7077,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S24": {
+    "Theta": -1.4917,
+    "Theta_G4": -0.4007,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S25": {
+    "Theta": -0.4725,
+    "Theta_G4": 0.6335,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S26": {
+    "Theta": 0.0208,
+    "Theta_G4": 0.0671,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S27": {
+    "Theta": 1.2571,
+    "Theta_G4": 2.9028,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S28": {
+    "Theta": 0.2057,
+    "Theta_G4": 0.1706,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S29": {
+    "Theta": 0.5845,
+    "Theta_G4": -0.3179,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S30": {
+    "Theta": -0.8223,
+    "Theta_G4": 0.1977,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S31": {
+    "Theta": 0.1364,
+    "Theta_G4": 0.817,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S32": {
+    "Theta": -0.4095,
+    "Theta_G4": -0.2125,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S33": {
+    "Theta": 1.3503,
+    "Theta_G4": 1.217,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S34": {
+    "Theta": 1.1396,
+    "Theta_G4": 1.0511,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S35": {
+    "Theta": -0.4048,
+    "Theta_G4": -0.103,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S36": {
+    "Theta": 1.0937,
+    "Theta_G4": 1.4548,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S37": {
+    "Theta": 0.4909,
+    "Theta_G4": 1.2881,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S38": {
+    "Theta": 2.4734,
+    "Theta_G4": 2.7985,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S39": {
+    "Theta": 2.19,
+    "Theta_G4": 2.5857,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  },
+  "S40": {
+    "Theta": -0.3261,
+    "Theta_G4": 0.2727,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4"
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1"
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5"
+          },
+          {
+            "item_id": "104",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1"
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9"
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 9"
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8"
+          },
+          {
+            "item_id": "108",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10"
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 8"
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 1"
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3"
+          }
+        ]
+      }
+    }
+  }
+}
