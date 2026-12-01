@@ -38,17 +38,15 @@ Choose one of two installs, depending on whether you will run models on your own
 **API models only.** No GPU needed, and it works on any computer:
 
 ``` bash
-pip install iit
+pip install "iit @ git+https://github.com/hotakamaeda/iit.git"
 ```
 
 **Local models and BERTScore**, run on your own GPU (a CPU works for small runs). Install PyTorch with CUDA first. On Windows in particular, a plain `pip install torch` installs a version without GPU support. Pick the command for your system at [pytorch.org](https://pytorch.org/get-started/locally/), for example:
 
 ``` bash
 pip install torch --index-url https://download.pytorch.org/whl/cu126
-pip install "iit[local]"
+pip install "iit[local] @ git+https://github.com/hotakamaeda/iit.git"
 ```
-
-To install the latest development version from GitHub instead, use `pip install "iit[local] @ git+https://github.com/hotakamaeda/iit.git"`.
 
 If you start with the API install and later use a local model, iit tells you which command to run.
 
