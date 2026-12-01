@@ -11,7 +11,7 @@ import pandas as pd
 # Optional dependencies
 # ---------------------------------------------------------------------------
 
-INSTALL_LOCAL = 'pip install "iit[local] @ git+https://github.com/hotakamaeda/iit.git"'
+INSTALL_LOCAL = 'pip install "iit[local]"'
 
 
 def missing_local(what, error):
