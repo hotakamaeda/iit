@@ -5,10 +5,10 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "iit"
 version = "0.1.0"
-description = "Item Interpretation Theory: validating natural-language score interpretations with language models"
+description = "Item Interpretation Theory: Gathering validity evidence for using summaries of student performance generated using language models"
 readme = "README.md"
 license = { text = "MIT" }
-authors = [{ name = "Hotaka Maeda" }]
+authors = [{ name = "Hotaka Maeda", email = "hotaka.maeda@gmail.com" }]
 requires-python = ">=3.10"
 dependencies = ["numpy", "pandas", "openai>=1.0"]
 
