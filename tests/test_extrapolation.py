@@ -91,8 +91,16 @@ def test_predict_responses_both_modes(tmp_path):
 
     text = _api(lambda p: "B")                       # text mode, always answers B
     pred, base = pr.predict_responses(students, items, text, SUBJ, GRADE)
+    assert len(pred) == 4 * 13 * 4 and len(base) == 13 * 4          # one row per rotation
     assert (pred["mode"] == "text").all() and pred["pred_option"].notna().all()
     assert set(pred["rotations_agree"].dropna()) == {0}
+    out2 = str(tmp_path / "pred_text.csv")
+    pr.predict_responses(students, items, text, SUBJ, GRADE, baseline=False, out_path=out2)
+    again, _ = pr.predict_responses(students, items, text, SUBJ, GRADE, baseline=False, out_path=out2)
+    assert len(again) == 4 * 13 * 4                                   # resume keeps every rotation
+    text.text_orders = "random"
+    pred, _ = pr.predict_responses(students, items, text, SUBJ, GRADE, baseline=False)
+    assert len(pred) == 4 * 13
 
 
 def test_different_numbers_of_options():
@@ -122,3 +130,26 @@ def test_different_numbers_of_options():
     text = _api(lambda p: "E")
     pred, _ = pr.predict_responses(students, items, text, SUBJ, GRADE, baseline=False)
     assert pred.set_index("item_id").loc["106", "pred_option"].notna().all()
+
+
+def test_text_mode_separate_rows_resume_everywhere(tmp_path):
+    from iit import aggregation
+    items, students = _setup(n=4)
+    summarize.generate_summaries(students, FakeWriter(), SUBJ, GRADE)
+    summarize.generate_rewrites(students, FakeWriter(), SUBJ, GRADE, kinds=("short",))
+    summarize.generate_nested_summaries(students, FakeWriter(), SUBJ, GRADE, n_levels=4, n_reps=1)
+    text = _api(lambda p: "1")                       # always answers 1: pure position bias
+    runs = [
+        lambda o: vg.version_agreement(students, text, SUBJ, GRADE, ["forward"],
+                                       ["forward", "forward_short"], n_b=2, out_path=o),
+        lambda o: score_btl.btl_judgments(students, text, SUBJ, GRADE, versions=("forward",),
+                                          out_path=o),
+        lambda o: aggregation.judge_triplets(students, text, SUBJ, GRADE, out_path=o),
+    ]
+    for i, run in enumerate(runs):
+        out = str(tmp_path / f"r{i}.csv")
+        first, again = run(out), run(out)
+        assert len(again) == len(first) and set(first["order_used"]) == {1, 2}
+        assert first["target_wins"].mean() == .5          # position bias cancels across the two rows
+    j = score_btl.btl_judgments(students, text, SUBJ, GRADE, versions=("forward",))
+    assert np.allclose(score_btl.score_btl(j)["btl"], 0)  # pure position bias carries no information

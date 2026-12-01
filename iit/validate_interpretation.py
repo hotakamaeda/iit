@@ -36,7 +36,7 @@ import random
 import pandas as pd
 
 from .data import item_level, option_level
-from .judge import order_report, order_settings, pairwise
+from .judge import expand, order_report, order_settings, pairwise
 from .utils import print_once, save_csv
 
 
@@ -197,16 +197,16 @@ def item_pairwise(items, judge, subject, sources, other_sources=None,
             target = item_level(item, src)
             for osrc in other_sources:
                 if osrc != src:
-                    rows.append({"item_id": iid, "target_source": src, "other_source": osrc,
+                    rows.extend(expand({"item_id": iid, "target_source": src, "other_source": osrc,
                                  "other_item_id": iid, "comparison": "same_item_other_source",
                                  "blueprint_matched": None,
-                                 **pairwise(judge, build, target, item_level(item, osrc), **order)})
+                                 }, pairwise(judge, build, target, item_level(item, osrc), **order)))
             for oid, matched in cross:
                 for osrc in other_sources:
-                    rows.append({"item_id": iid, "target_source": src, "other_source": osrc,
+                    rows.extend(expand({"item_id": iid, "target_source": src, "other_source": osrc,
                                  "other_item_id": oid, "comparison": "cross_item",
                                  "blueprint_matched": matched,
-                                 **pairwise(judge, build, target, item_level(items[oid], osrc), **order)})
+                                 }, pairwise(judge, build, target, item_level(items[oid], osrc), **order)))
         _progress(n, len(ids))
     return _finish(rows, out_path, ["comparison", "blueprint_matched", "target_source", "other_source"])
 
@@ -234,13 +234,13 @@ def option_pairwise(items, judge, subject, sources, other_sources=None,
 
             def add(src, target, osrc, oid, onm, comparison, matched):
                 other = option_level(items[oid], onm, osrc)
-                rows.append({"item_id": iid, "selected_option": sel,
+                rows.extend(expand({"item_id": iid, "selected_option": sel,
                              "sel_is_correct": int(sel_correct),
                              "target_source": src, "other_source": osrc,
                              "other_item_id": oid, "other_option": onm,
                              "other_is_correct": int(onm == items[oid]["correct_option"]),
                              "comparison": comparison, "blueprint_matched": matched,
-                             **pairwise(judge, build, target, other, **order)})
+                             }, pairwise(judge, build, target, other, **order)))
 
             for src in sources:
                 target = option_level(item, sel, src)
@@ -282,12 +282,12 @@ def item_agreement(items, judge, subject, source, reference="human", foreign_sou
         build = lambda a, b: prompt_item_agreement(ref, a, b, subject)
         for oid, matched in _cross_items(ids, items, iid, n_matched, n_unmatched, rng):
             for fsrc in foreign_sources:
-                rows.append({"item_id": iid, "other_item_id": oid,
+                rows.extend(expand({"item_id": iid, "other_item_id": oid,
                              "reference_source": reference, "target_source": source,
                              "foreign_source": fsrc,
                              "foreign_matches_reference": int(fsrc == reference),
                              "comparison": "cross_item", "blueprint_matched": matched,
-                             **pairwise(judge, build, target, item_level(items[oid], fsrc), **order)})
+                             }, pairwise(judge, build, target, item_level(items[oid], fsrc), **order)))
         _progress(n, len(ids))
     return _finish(rows, out_path, ["comparison", "blueprint_matched", "reference_source", "foreign_source"])
 
@@ -311,7 +311,7 @@ def option_agreement(items, judge, subject, source, reference="human", foreign_s
             sel_correct = sel == item["correct_option"]
 
             def add(fsrc, oid, onm, comparison, matched):
-                rows.append({"item_id": iid, "selected_option": sel,
+                rows.extend(expand({"item_id": iid, "selected_option": sel,
                              "sel_is_correct": int(sel_correct),
                              "reference_source": reference, "target_source": source,
                              "foreign_source": fsrc,
@@ -319,7 +319,7 @@ def option_agreement(items, judge, subject, source, reference="human", foreign_s
                              "other_item_id": oid, "other_option": onm,
                              "other_is_correct": int(onm == items[oid]["correct_option"]),
                              "comparison": comparison, "blueprint_matched": matched,
-                             **pairwise(judge, build, target, option_level(items[oid], onm, fsrc), **order)})
+                             }, pairwise(judge, build, target, option_level(items[oid], onm, fsrc), **order)))
 
             for fsrc in foreign_sources:
                 others = [nm for nm in names if nm != sel]

@@ -22,7 +22,7 @@ import random
 import numpy as np
 import pandas as pd
 
-from .judge import order_report, order_settings, pairwise
+from .judge import expand, order_report, order_settings, pairwise
 from .utils import print_once, previous_rows, save_csv, text_hash
 
 _KEY = ["a_id", "b_id", "texts"]
@@ -130,8 +130,8 @@ def btl_judgments(students, judge, subject, grade, versions=("forward",), n_with
     order = order_settings(judge, debias, seed)
     build = lambda a, b: prompt_btl(a, b, subject, grade)
     for n, t in enumerate(todo, start=1):
-        rows.append({**{c: v for c, v in t.items() if c not in ("A", "B")},
-                     **pairwise(judge, build, t["A"], t["B"], **order)})
+        rows.extend(expand({**{c: v for c, v in t.items() if c not in ("A", "B")},
+                     }, pairwise(judge, build, t["A"], t["B"], **order)))
         if out_path and n % save_every == 0:
             save_csv(rows, out_path)
         if n % 200 == 0 or n == len(todo):

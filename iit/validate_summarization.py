@@ -28,7 +28,7 @@ import re
 import pandas as pd
 
 from .data import student_items
-from .judge import order_report, order_settings, pairwise
+from .judge import expand, order_report, order_settings, pairwise
 from .utils import id_key, is_correct, print_once, save_csv
 
 _LABEL_NOTE = ("Each explanation may state whether the option it describes is correct or "
@@ -88,14 +88,14 @@ def response_inference(students, judge, subject, grade, variants=("forward",), n
                 build = lambda a, b, s=summary: prompt_response(s, a, b, subject, grade)
                 for b_iid, b_opt, b_txt in picked:
                     p = pos.get(iid, {})
-                    rows.append({"student_id": sid, "item_id": iid, "variant": variant,
+                    rows.extend(expand({"student_id": sid, "item_id": iid, "variant": variant,
                                  "selected_option": e.get("student_response"),
                                  "student_score": e.get("student_score"),
                                  "other_item_id": b_iid, "other_option": b_opt,
                                  "forward_position": p.get("forward"),
                                  "reverse_position": p.get("reverse"),
                                  "n_items": p.get("n_items"),
-                                 **pairwise(judge, build, target, b_txt, **order)})
+                                 }, pairwise(judge, build, target, b_txt, **order)))
         if n % 5 == 0 or n == len(ready):
             print(f"    judged {n}/{len(ready)} students")
 
@@ -184,13 +184,13 @@ def student_inference(students, judge, subject, grade, variant="forward", n_b=10
         build = lambda a, b, ri=ri: prompt_student(ri["interps"], a, b, subject, grade)
         for j in random.Random(f"{seed}|{sid}").sample(others, min(n_b, len(others))):
             rj = rec[j]
-            rows.append({"student_id": sid, "b_student": j, "n_items": ri["n_items"],
+            rows.extend(expand({"student_id": sid, "b_student": j, "n_items": ri["n_items"],
                          "n_correct_A": ri["n_correct"], "n_correct_B": rj["n_correct"],
                          "score_diff": abs(ri["n_correct"] - rj["n_correct"]),
                          "score_A": ri["score"], "score_B": rj["score"],
                          "words_A": len(ri["summary"].split()),
                          "words_B": len(rj["summary"].split()),
-                         **pairwise(judge, build, ri["summary"], rj["summary"], **order)})
+                         }, pairwise(judge, build, ri["summary"], rj["summary"], **order)))
         if n % 5 == 0 or n == len(ids):
             print(f"    judged {n}/{len(ids)} students")
 

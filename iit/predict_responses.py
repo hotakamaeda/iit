@@ -78,6 +78,11 @@ Which option do you select? Answer with only {letters}.
 Answer:""")
 
 
+def _parts(res):
+    """One result per row: every rotation when rotations are saved separately."""
+    return res.get("separate_rows") or [res]
+
+
 def _result(res, item):
     probs, key = res["probs"], item["correct_option"]
     pred = max(probs, key=probs.get) if probs else None
@@ -85,7 +90,8 @@ def _result(res, item):
             "pred_option": pred, "pred_prob": probs[pred] if probs else None,
             "pred_correct": None if pred is None else int(pred == key),
             "p_correct": probs.get(key) if probs else None,
-            "probs": json.dumps(probs), "rotation_used": res["rotation_used"],
+            "probs": json.dumps(probs), "text_orders": res.get("text_orders"),
+            "rotation_used": res["rotation_used"],
             "rotations_agree": res.get("rotations_agree"),
             "labels_floored": res.get("labels_floored", 0),
             "by_rotation": json.dumps(res["by_rotation"])}
@@ -114,15 +120,14 @@ def predict_responses(students, items, judge, subject, grade, versions=("forward
             item = items[iid]
             res = rotated_choice(judge, lambda o, it=item: prompt_response_baseline(it, o, subject, grade),
                                  options(item), seed=seed, **order)
-            base_rows.append({"item_id": iid, **_result(res, item)})
+            base_rows += [{"item_id": iid, **_result(r, item)} for r in _parts(res)]
         if baseline_path:
             save_csv(base_rows, baseline_path)
 
-    prev = {}
-    if out_path:
-        if os.path.exists(out_path):
-            for r in pd.read_csv(out_path, dtype={"student_id": str, "item_id": str}).to_dict("records"):
-                prev[(r["student_id"], r["version"], r["item_id"])] = r
+    prev = {}                                   # all rows of a prediction, one per rotation if separate
+    if out_path and os.path.exists(out_path):
+        for r in pd.read_csv(out_path, dtype={"student_id": str, "item_id": str}).to_dict("records"):
+            prev.setdefault((r["student_id"], r["version"], r["item_id"]), []).append(r)
     rows, n_new = [], 0
     for n_st, (sid, st) in enumerate(students.items(), start=1):
         for v in versions:
@@ -132,17 +137,19 @@ def predict_responses(students, items, judge, subject, grade, versions=("forward
             for e in student_items(st):
                 iid, actual = str(e["item_id"]), str(e.get("student_response", ""))
                 if (sid, v, iid) in prev:
-                    rows.append(prev[(sid, v, iid)])
+                    rows += prev[(sid, v, iid)]
                     continue
                 item = items[iid]
                 res = rotated_choice(judge, lambda o, it=item: prompt_response(summary, it, o, subject, grade),
                                      options(item), seed=seed, **order)
-                r = _result(res, item)
-                probs = res["probs"] or {}
-                rows.append({"student_id": sid, "version": v, "item_id": iid,
-                             "actual_option": actual, "actual_correct": int(is_correct(e.get("student_score"))),
-                             **r, "p_actual": probs.get(actual) if probs else None,
-                             "match": None if r["pred_option"] is None else int(r["pred_option"] == actual)})
+                for part in _parts(res):
+                    r = _result(part, item)
+                    probs = part["probs"] or {}
+                    rows.append({"student_id": sid, "version": v, "item_id": iid,
+                                 "actual_option": actual,
+                                 "actual_correct": int(is_correct(e.get("student_score"))),
+                                 **r, "p_actual": probs.get(actual) if probs else None,
+                                 "match": None if r["pred_option"] is None else int(r["pred_option"] == actual)})
                 n_new += 1
                 if out_path and n_new % save_every == 0:
                     save_csv(rows, out_path)
@@ -161,11 +168,20 @@ def predict_responses(students, items, judge, subject, grade, versions=("forward
 # ---------------------------------------------------------------------------
 
 def _other_students(d):
-    """Each student's predictions scored against every other student's responses."""
-    P = d.pivot(index="student_id", columns="item_id", values="pred_option")
-    A = d.pivot(index="student_id", columns="item_id", values="actual_option").reindex_like(P)
-    m = [(P.loc[s] == A.loc[t]).mean() for s in P.index for t in P.index if s != t]
-    return float(np.mean(m)) if m else float("nan")
+    """
+    Each prediction scored against the responses of every other student to the
+    same item, averaged over predictions.
+    """
+    actual = d.drop_duplicates(["student_id", "item_id"])[["student_id", "item_id", "actual_option"]]
+    counts = actual.groupby(["item_id", "actual_option"]).size().to_dict()
+    n_item = actual.groupby("item_id").size().to_dict()
+    rates = []
+    for r in d.itertuples():
+        others = n_item[r.item_id] - 1
+        if others > 0:
+            same = counts.get((r.item_id, r.pred_option), 0) - int(r.actual_option == r.pred_option)
+            rates.append(same / others)
+    return float(np.mean(rates)) if rates else float("nan")
 
 
 def _distractor_match(d):
@@ -213,7 +229,9 @@ def summarize_predictions(pred, base, students=None, score_key="Theta"):
               f"predicted correct on {base['pred_correct'].mean():.3f} of items, "
               f"distractor match {dm:.3f}")
 
-    per = (d.groupby(["version", "student_id"])
+    per = (d.groupby(["version", "student_id", "item_id"])            # rotations of one item averaged
+             .agg(p_correct=("p_correct", "mean"), actual_correct=("actual_correct", "first"))
+             .groupby(["version", "student_id"])
              .agg(expected=("p_correct", "sum"), observed=("actual_correct", "sum"))
              .reset_index())
     print("\n  === by student: expected number correct (sum of p_correct) ===")
@@ -228,4 +246,5 @@ def summarize_predictions(pred, base, students=None, score_key="Theta"):
         out.append(r)
     print(pd.DataFrame(out).set_index("version").round(3).to_string())
     if (d["mode"] == "text").any():
-        print("  note: with text answers, p_correct is 0 or 1, so expected equals predicted number correct")
+        print("  note: with text answers, p_correct is 0 or 1 per row. With separate rotations, "
+              "expected number correct averages the rotations of each item.")

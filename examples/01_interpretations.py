@@ -10,7 +10,7 @@ each other (agreement). If your items have human-written evidence statements
 and option rationales, the model interpretations are also checked against them.
 Set HAS_HUMAN = False if they do not.
 
-Results go to outputs/. Interpretations are cached, so a rerun only retries
+Results go to examples/example_output/. Interpretations are cached, so a rerun only retries
 items that failed.
 """
 
@@ -18,7 +18,7 @@ import iit
 from iit import interpret, validate_interpretation as vi
 
 SUBJECT = "English Language Arts and Literacy"
-OUT = "outputs"
+OUT = "examples/example_output"
 HAS_HUMAN = True            # the example items include human interpretations
 
 items = iit.load_items("examples/data/items.json")

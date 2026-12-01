@@ -1,0 +1,863 @@
+{
+  "S01": {
+    "Theta": 0.8659,
+    "Theta_G4": 1.5596,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 4",
+            "interp_chosen": "Correctly answering the item requires the ability to identify the main idea and central theme of a narrative text by analyzing character actions, setting, and key events. This option is correct because the story emphasizes that Maya's simple red kite succeeded, showing that simplicity and strength matter more than appearance or complexity.",
+            "interp_others": {
+              "B": "Correctly answering the item requires the ability to identify the main idea and central theme of a narrative text by analyzing character actions, setting, and key events. This option is incorrect because the story does not state or imply that kites should always be shaped like animals; animal shapes are just one example.",
+              "C": "Correctly answering the item requires the ability to identify the main idea and central theme of a narrative text by analyzing character actions, setting, and key events. This option is incorrect because the story focuses on the kite's performance and strength, not winning every contest or the importance of winning.",
+              "D": "Correctly answering the item requires the ability to identify the main idea and central theme of a narrative text by analyzing character actions, setting, and key events. This option is incorrect because the story does not discuss weather or grandparents' knowledge of weather; it focuses on kite design and strength."
+            }
+          },
+          {
+            "item_id": "102",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 1",
+            "interp_chosen": "Correctly answering the item requires the ability to infer character emotions from textual details and identify subtle emotional shifts in a narrative. This option is incorrect because the passage does not indicate excitement; Maya's reaction is hesitant, not enthusiastic.",
+            "interp_others": {
+              "B": "Correctly answering the item requires the ability to infer character emotions from textual details and identify subtle emotional shifts in a narrative. This option is correct because Maya whispers 'Maybe we should go home,' showing doubt and uncertainty about her kite's appearance.",
+              "C": "Correctly answering the item requires the ability to infer character emotions from textual details and identify subtle emotional shifts in a narrative. This option is incorrect because there is no evidence of anger in the passage; Maya's tone is quiet and thoughtful.",
+              "D": "Correctly answering the item requires the ability to infer character emotions from textual details and identify subtle emotional shifts in a narrative. This option is incorrect because the passage does not mention sleepiness; Maya is actively engaged in the kite contest."
+            }
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5",
+            "interp_chosen": "Correctly answering the item requires the ability to infer the meaning of a word in context using vocabulary and comprehension skills from a narrative text. This option is correct because 'fell over and over' matches the description of kites losing balance and dropping in the story.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to infer the meaning of a word in context using vocabulary and comprehension skills from a narrative text. This option is incorrect because 'flew up quickly' contradicts the context of kites falling, not rising, after being affected by wind.",
+              "C": "Correctly answering the item requires the ability to infer the meaning of a word in context using vocabulary and comprehension skills from a narrative text. This option is incorrect because 'changed color' is not related to the action of kites moving in the wind or falling.",
+              "D": "Correctly answering the item requires the ability to infer the meaning of a word in context using vocabulary and comprehension skills from a narrative text. This option is incorrect because 'made a loud noise' is not described in the passage regarding the kites' movement or behavior."
+            }
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1",
+            "interp_chosen": "Correctly answering the item requires the ability to infer central ideas and supporting details from a text to determine cause and effect. This option is correct because the text explicitly states that the kite needed to be strong, and it flew the longest due to that strength.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to infer central ideas and supporting details from a text to determine cause and effect. This option is incorrect because the passage does not state that Maya's kite was the biggest, and size is not linked to flight duration.",
+              "B": "Correctly answering the item requires the ability to infer central ideas and supporting details from a text to determine cause and effect. This option is incorrect because the kite's shape is not mentioned as a factor in how long it flew.",
+              "D": "Correctly answering the item requires the ability to infer central ideas and supporting details from a text to determine cause and effect. This option is incorrect because Grandpa did not hold the string; Maya held it, and the text does not link his action to flight duration."
+            }
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9",
+            "interp_chosen": "Correctly answering the item requires the ability to apply capitalization rules for proper nouns and the first word of a sentence. This option is correct because it capitalizes only the first word and the day of the week properly, following standard capitalization rules.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to apply capitalization rules for proper nouns and the first word of a sentence. This option is incorrect because 'monday' is not capitalized; days of the week should begin with a capital letter.",
+              "B": "Correctly answering the item requires the ability to apply capitalization rules for proper nouns and the first word of a sentence. This option is incorrect because 'Zoo' is capitalized incorrectly; only the first letter of a proper noun should be capitalized, not the entire word.",
+              "D": "Correctly answering the item requires the ability to apply capitalization rules for proper nouns and the first word of a sentence. This option is incorrect because 'we' is not capitalized at the beginning of the sentence."
+            }
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3",
+            "interp_chosen": "Correctly answering the item requires the ability to evaluate sources based on their relevance and accuracy to a specific topic, such as biological growth processes. This option is correct because it provides factual, science-based information about a frog's life cycle, directly relevant to the topic of growth.",
+            "interp_others": {
+              "B": "Correctly answering the item requires the ability to evaluate sources based on their relevance and accuracy to a specific topic, such as biological growth processes. This option is incorrect because a poem about a pond at night focuses on atmosphere and imagery, not biological growth processes.",
+              "C": "Correctly answering the item requires the ability to evaluate sources based on their relevance and accuracy to a specific topic, such as biological growth processes. This option is incorrect because a pet supply website offers commercial information, not reliable scientific details about frog development.",
+              "D": "Correctly answering the item requires the ability to evaluate sources based on their relevance and accuracy to a specific topic, such as biological growth processes. This option is incorrect because a fictional story about a talking frog prince lacks factual content about real frog growth."
+            }
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 9",
+            "interp_chosen": "Correctly answering the item requires the ability to identify the central theme of a text by synthesizing key details and recognizing the overarching message. This option is correct because it summarizes the primary purpose of the passage: beavers' construction activities and their benefits to themselves and other animals.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to identify the central theme of a text by synthesizing key details and recognizing the overarching message. This option is incorrect because it describes a detail, not the main idea of the passage.",
+              "C": "Correctly answering the item requires the ability to identify the central theme of a text by synthesizing key details and recognizing the overarching message. This option is incorrect because it misrepresents the passage, which states wolves and bears cannot enter the lodge, not that they hunt beavers.",
+              "D": "Correctly answering the item requires the ability to identify the central theme of a text by synthesizing key details and recognizing the overarching message. This option is incorrect because it is a general fact not central to the passage's main idea."
+            }
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8",
+            "interp_chosen": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is correct because the passage explicitly states the underwater door prevents wolves and bears from entering the lodge.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is incorrect because the passage does not mention temperature control or insulation as a reason for the underwater door.",
+              "B": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is incorrect because fish do not live in the lodge; the passage states fish live in the pond, not inside the lodge.",
+              "D": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is incorrect because the passage does not link the underwater door to food finding or foraging behavior."
+            }
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8",
+            "interp_chosen": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is correct because the passage explicitly states that the dam slows water and creates a deep pond.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is incorrect because building a dam does not cause the stream to dry up; instead, it slows water flow and creates a pond.",
+              "C": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is incorrect because the passage does not mention trees growing taller as a result of dam construction.",
+              "D": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is incorrect because the passage says fish live in the ponds, not that they leave the stream."
+            }
+          },
+          {
+            "item_id": "108",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10",
+            "interp_chosen": "Correctly answering the item requires the ability to infer meaning from text and identify the cause-and-effect relationship between beaver actions and their impact on the environment. This option is incorrect because the passage states beavers build lodges for themselves and also create ponds that benefit other animals, not just themselves.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to infer meaning from text and identify the cause-and-effect relationship between beaver actions and their impact on the environment. This option is correct because it accurately reflects the passage's explanation that beavers alter their environment in ways that benefit multiple species, aligning with the term 'ecosystem engineers'.",
+              "B": "Correctly answering the item requires the ability to infer meaning from text and identify the cause-and-effect relationship between beaver actions and their impact on the environment. This option is incorrect because the passage does not mention beavers studying other animals; this detail is not supported by the text.",
+              "C": "Correctly answering the item requires the ability to infer meaning from text and identify the cause-and-effect relationship between beaver actions and their impact on the environment. This option is incorrect because beavers use natural materials like branches and mud, not tools made by people, as stated in the passage."
+            }
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 8",
+            "interp_chosen": "Correctly answering the item requires the ability to identify logical sequence and cause-and-effect relationships in simple narrative sentences. So shows a cause-and-effect relationship, logically connecting the desire to plant with the action of buying seeds.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to identify logical sequence and cause-and-effect relationships in simple narrative sentences. However indicates a contrast, which does not fit the logical flow of a sequence where planting follows buying seeds.",
+              "B": "Correctly answering the item requires the ability to identify logical sequence and cause-and-effect relationships in simple narrative sentences. Instead suggests a substitution, which contradicts the idea of Sam buying seeds after wanting to plant.",
+              "D": "Correctly answering the item requires the ability to identify logical sequence and cause-and-effect relationships in simple narrative sentences. Because implies a reason for wanting to plant, which does not connect to the action of buying seeds in the sequence."
+            }
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 1",
+            "interp_chosen": "Correctly answering the item requires the ability to identify a concluding sentence that logically and coherently summarizes the main ideas of a paragraph. This option is correct because it summarizes the paragraph's key points and provides a logical, thematic conclusion that reinforces the central idea.",
+            "interp_others": {
+              "B": "Correctly answering the item requires the ability to identify a concluding sentence that logically and coherently summarizes the main ideas of a paragraph. This option is incorrect because it introduces a new topic unrelated to the paragraph's focus on dogs as pets.",
+              "C": "Correctly answering the item requires the ability to identify a concluding sentence that logically and coherently summarizes the main ideas of a paragraph. This option is incorrect because it introduces personal detail that does not connect to or conclude the paragraph's main ideas.",
+              "D": "Correctly answering the item requires the ability to identify a concluding sentence that logically and coherently summarizes the main ideas of a paragraph. This option is incorrect because it provides irrelevant, specific detail that does not extend or conclude the paragraph's central argument."
+            }
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3",
+            "interp_chosen": "Correctly answering the item requires the ability to identify a factual detail that supports an environmental benefit of recycling. This option is correct because it directly links recycling to environmental protection by preserving trees.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to identify a factual detail that supports an environmental benefit of recycling. This option is incorrect because it describes a feature of recycling bins, not a benefit to the Earth.",
+              "C": "Correctly answering the item requires the ability to identify a factual detail that supports an environmental benefit of recycling. This option is incorrect because it mentions a human error, not a positive impact on the Earth.",
+              "D": "Correctly answering the item requires the ability to identify a factual detail that supports an environmental benefit of recycling. This option is incorrect because it describes a schedule, not a benefit to the environment."
+            }
+          }
+        ]
+      }
+    },
+    "summaries": {
+      "forward": "The student demonstrates a highly consistent and sophisticated understanding of narrative and informational text analysis at the Grade 3 level, consistently identifying main ideas, inferring character emotions and word meanings, and accurately interpreting cause-and-effect relationships across both literary and science texts. Their primary strength lies in their ability to infer central themes, extract factual details, and apply grammatical conventions such as capitalization with precision and accuracy. The student shows particular proficiency in analyzing character actions, setting, and key events to determine central themes and in recognizing logical sequences and cause-and-effect relationships in both narrative and natural science contexts. While they correctly identify emotional shifts and contextual meanings, one instance of emotional inference is incorrect, indicating a minor inconsistency in emotional interpretation. There is one instance where a cause-and-effect inference is incorrectly selected, suggesting a slight weakness in distinguishing between direct and indirect impacts in environmental texts. Overall, the student’s performance is strong, reliable, and aligned with advanced Grade 3 standards in reading comprehension and textual analysis.",
+      "forward_short": "The student demonstrates a strong, consistent ability to identify main ideas, infer character emotions and cause-and-effect relationships, and apply grammatical conventions, with a minor weakness in distinguishing direct from indirect effects in environmental texts and one incorrect emotional inference.",
+      "forward_student": "You do a great job reading stories and science texts. You can find the main idea, guess what characters feel, and understand what happens because of what else happens. You use capital letters correctly and pay close attention to details. You sometimes make a small mistake when guessing how a character feels or when figuring out what causes something to happen in a science story. But overall, you’re doing very well and showing strong reading skills. Keep going—you’re doing great!",
+      "gemma_forward": "Overall, this Grade 3 student demonstrated a remarkably strong and consistently proficient understanding of foundational English Language Arts and Literacy skills. The student consistently excelled at tasks requiring close reading, particularly when identifying overarching themes and morals within narrative texts, as evidenced by several correct responses regarding character emotions and the central ideas of stories. Furthermore, the student displayed a clear ability to accurately determine word meanings in context, establish cause-and-effect relationships, and synthesize information from both narrative and nonfiction passages – notably in questions about dam construction and frog development.  However, the student occasionally struggled with inferential reasoning, particularly when interpreting the broader implications of textual details, as shown by the incorrect response regarding beavers and their environment.  Despite this minor area of weakness, the student demonstrated a solid grasp of grammar conventions, successfully applying capitalization rules and transitional words to construct coherent sentences. Finally, the student’s ability to identify relevant sources and connect supporting details to central ideas regarding environmental responsibility was consistently accurate and thoughtfully executed.",
+      "gemma_forward_short": "This Grade 3 student consistently demonstrated strong foundational ELA skills, particularly in close reading, determining word meanings, and synthesizing information, while occasionally needing support with inferential reasoning.",
+      "gemma_forward_student": "You did a really great job in English Language Arts! You’re very good at reading closely and understanding what stories are about, like how characters feel and the main ideas. You also do a fantastic job figuring out what words mean and connecting ideas from different kinds of writing, like stories and information about animals. Sometimes, you need a little extra help thinking about what things *really* mean when you read, but you’re getting better at it. You’re also really good at using correct grammar, like using capitals and joining sentences together. And you always do a thoughtful job when talking about taking care of our environment!"
+    },
+    "positions": {
+      "101": {
+        "forward": 0,
+        "reverse": 12,
+        "n_items": 13
+      },
+      "102": {
+        "forward": 1,
+        "reverse": 11,
+        "n_items": 13
+      },
+      "103": {
+        "forward": 2,
+        "reverse": 10,
+        "n_items": 13
+      },
+      "104": {
+        "forward": 3,
+        "reverse": 9,
+        "n_items": 13
+      },
+      "105": {
+        "forward": 4,
+        "reverse": 8,
+        "n_items": 13
+      },
+      "106": {
+        "forward": 5,
+        "reverse": 7,
+        "n_items": 13
+      },
+      "107": {
+        "forward": 6,
+        "reverse": 6,
+        "n_items": 13
+      },
+      "108": {
+        "forward": 7,
+        "reverse": 5,
+        "n_items": 13
+      },
+      "109": {
+        "forward": 8,
+        "reverse": 4,
+        "n_items": 13
+      },
+      "110": {
+        "forward": 9,
+        "reverse": 3,
+        "n_items": 13
+      },
+      "111": {
+        "forward": 10,
+        "reverse": 2,
+        "n_items": 13
+      },
+      "112": {
+        "forward": 11,
+        "reverse": 1,
+        "n_items": 13
+      },
+      "113": {
+        "forward": 12,
+        "reverse": 0,
+        "n_items": 13
+      }
+    },
+    "summary_item_order": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113"
+    ]
+  },
+  "S02": {
+    "Theta": 0.4451,
+    "Theta_G4": 0.2525,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4",
+            "interp_chosen": "Correctly answering the item requires the ability to identify the main idea and central theme of a narrative text by analyzing character actions, setting, and key events. This option is incorrect because the story focuses on the kite's performance and strength, not winning every contest or the importance of winning.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to identify the main idea and central theme of a narrative text by analyzing character actions, setting, and key events. This option is correct because the story emphasizes that Maya's simple red kite succeeded, showing that simplicity and strength matter more than appearance or complexity.",
+              "B": "Correctly answering the item requires the ability to identify the main idea and central theme of a narrative text by analyzing character actions, setting, and key events. This option is incorrect because the story does not state or imply that kites should always be shaped like animals; animal shapes are just one example.",
+              "D": "Correctly answering the item requires the ability to identify the main idea and central theme of a narrative text by analyzing character actions, setting, and key events. This option is incorrect because the story does not discuss weather or grandparents' knowledge of weather; it focuses on kite design and strength."
+            }
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1",
+            "interp_chosen": "Correctly answering the item requires the ability to infer character emotions from textual details and identify subtle emotional shifts in a narrative. This option is correct because Maya whispers 'Maybe we should go home,' showing doubt and uncertainty about her kite's appearance.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to infer character emotions from textual details and identify subtle emotional shifts in a narrative. This option is incorrect because the passage does not indicate excitement; Maya's reaction is hesitant, not enthusiastic.",
+              "C": "Correctly answering the item requires the ability to infer character emotions from textual details and identify subtle emotional shifts in a narrative. This option is incorrect because there is no evidence of anger in the passage; Maya's tone is quiet and thoughtful.",
+              "D": "Correctly answering the item requires the ability to infer character emotions from textual details and identify subtle emotional shifts in a narrative. This option is incorrect because the passage does not mention sleepiness; Maya is actively engaged in the kite contest."
+            }
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5",
+            "interp_chosen": "Correctly answering the item requires the ability to infer the meaning of a word in context using vocabulary and comprehension skills from a narrative text. This option is correct because 'fell over and over' matches the description of kites losing balance and dropping in the story.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to infer the meaning of a word in context using vocabulary and comprehension skills from a narrative text. This option is incorrect because 'flew up quickly' contradicts the context of kites falling, not rising, after being affected by wind.",
+              "C": "Correctly answering the item requires the ability to infer the meaning of a word in context using vocabulary and comprehension skills from a narrative text. This option is incorrect because 'changed color' is not related to the action of kites moving in the wind or falling.",
+              "D": "Correctly answering the item requires the ability to infer the meaning of a word in context using vocabulary and comprehension skills from a narrative text. This option is incorrect because 'made a loud noise' is not described in the passage regarding the kites' movement or behavior."
+            }
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1",
+            "interp_chosen": "Correctly answering the item requires the ability to infer central ideas and supporting details from a text to determine cause and effect. This option is correct because the text explicitly states that the kite needed to be strong, and it flew the longest due to that strength.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to infer central ideas and supporting details from a text to determine cause and effect. This option is incorrect because the passage does not state that Maya's kite was the biggest, and size is not linked to flight duration.",
+              "B": "Correctly answering the item requires the ability to infer central ideas and supporting details from a text to determine cause and effect. This option is incorrect because the kite's shape is not mentioned as a factor in how long it flew.",
+              "D": "Correctly answering the item requires the ability to infer central ideas and supporting details from a text to determine cause and effect. This option is incorrect because Grandpa did not hold the string; Maya held it, and the text does not link his action to flight duration."
+            }
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 9",
+            "interp_chosen": "Correctly answering the item requires the ability to apply capitalization rules for proper nouns and the first word of a sentence. This option is incorrect because 'we' is not capitalized at the beginning of the sentence.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to apply capitalization rules for proper nouns and the first word of a sentence. This option is incorrect because 'monday' is not capitalized; days of the week should begin with a capital letter.",
+              "B": "Correctly answering the item requires the ability to apply capitalization rules for proper nouns and the first word of a sentence. This option is incorrect because 'Zoo' is capitalized incorrectly; only the first letter of a proper noun should be capitalized, not the entire word.",
+              "C": "Correctly answering the item requires the ability to apply capitalization rules for proper nouns and the first word of a sentence. This option is correct because it capitalizes only the first word and the day of the week properly, following standard capitalization rules."
+            }
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3",
+            "interp_chosen": "Correctly answering the item requires the ability to evaluate sources based on their relevance and accuracy to a specific topic, such as biological growth processes. This option is correct because it provides factual, science-based information about a frog's life cycle, directly relevant to the topic of growth.",
+            "interp_others": {
+              "B": "Correctly answering the item requires the ability to evaluate sources based on their relevance and accuracy to a specific topic, such as biological growth processes. This option is incorrect because a poem about a pond at night focuses on atmosphere and imagery, not biological growth processes.",
+              "C": "Correctly answering the item requires the ability to evaluate sources based on their relevance and accuracy to a specific topic, such as biological growth processes. This option is incorrect because a pet supply website offers commercial information, not reliable scientific details about frog development.",
+              "D": "Correctly answering the item requires the ability to evaluate sources based on their relevance and accuracy to a specific topic, such as biological growth processes. This option is incorrect because a fictional story about a talking frog prince lacks factual content about real frog growth."
+            }
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9",
+            "interp_chosen": "Correctly answering the item requires the ability to identify the central theme of a text by synthesizing key details and recognizing the overarching message. This option is incorrect because it describes a detail, not the main idea of the passage.",
+            "interp_others": {
+              "B": "Correctly answering the item requires the ability to identify the central theme of a text by synthesizing key details and recognizing the overarching message. This option is correct because it summarizes the primary purpose of the passage: beavers' construction activities and their benefits to themselves and other animals.",
+              "C": "Correctly answering the item requires the ability to identify the central theme of a text by synthesizing key details and recognizing the overarching message. This option is incorrect because it misrepresents the passage, which states wolves and bears cannot enter the lodge, not that they hunt beavers.",
+              "D": "Correctly answering the item requires the ability to identify the central theme of a text by synthesizing key details and recognizing the overarching message. This option is incorrect because it is a general fact not central to the passage's main idea."
+            }
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8",
+            "interp_chosen": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is correct because the passage explicitly states the underwater door prevents wolves and bears from entering the lodge.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is incorrect because the passage does not mention temperature control or insulation as a reason for the underwater door.",
+              "B": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is incorrect because fish do not live in the lodge; the passage states fish live in the pond, not inside the lodge.",
+              "D": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is incorrect because the passage does not link the underwater door to food finding or foraging behavior."
+            }
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8",
+            "interp_chosen": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is correct because the passage explicitly states that the dam slows water and creates a deep pond.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is incorrect because building a dam does not cause the stream to dry up; instead, it slows water flow and creates a pond.",
+              "C": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is incorrect because the passage does not mention trees growing taller as a result of dam construction.",
+              "D": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is incorrect because the passage says fish live in the ponds, not that they leave the stream."
+            }
+          },
+          {
+            "item_id": "108",
+            "student_response": "B",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10",
+            "interp_chosen": "Correctly answering the item requires the ability to infer meaning from text and identify the cause-and-effect relationship between beaver actions and their impact on the environment. This option is incorrect because the passage does not mention beavers studying other animals; this detail is not supported by the text.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to infer meaning from text and identify the cause-and-effect relationship between beaver actions and their impact on the environment. This option is correct because it accurately reflects the passage's explanation that beavers alter their environment in ways that benefit multiple species, aligning with the term 'ecosystem engineers'.",
+              "C": "Correctly answering the item requires the ability to infer meaning from text and identify the cause-and-effect relationship between beaver actions and their impact on the environment. This option is incorrect because beavers use natural materials like branches and mud, not tools made by people, as stated in the passage.",
+              "D": "Correctly answering the item requires the ability to infer meaning from text and identify the cause-and-effect relationship between beaver actions and their impact on the environment. This option is incorrect because the passage states beavers build lodges for themselves and also create ponds that benefit other animals, not just themselves."
+            }
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 8",
+            "interp_chosen": "Correctly answering the item requires the ability to identify logical sequence and cause-and-effect relationships in simple narrative sentences. So shows a cause-and-effect relationship, logically connecting the desire to plant with the action of buying seeds.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to identify logical sequence and cause-and-effect relationships in simple narrative sentences. However indicates a contrast, which does not fit the logical flow of a sequence where planting follows buying seeds.",
+              "B": "Correctly answering the item requires the ability to identify logical sequence and cause-and-effect relationships in simple narrative sentences. Instead suggests a substitution, which contradicts the idea of Sam buying seeds after wanting to plant.",
+              "D": "Correctly answering the item requires the ability to identify logical sequence and cause-and-effect relationships in simple narrative sentences. Because implies a reason for wanting to plant, which does not connect to the action of buying seeds in the sequence."
+            }
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 1",
+            "interp_chosen": "Correctly answering the item requires the ability to identify a concluding sentence that logically and coherently summarizes the main ideas of a paragraph. This option is incorrect because it provides irrelevant, specific detail that does not extend or conclude the paragraph's central argument.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to identify a concluding sentence that logically and coherently summarizes the main ideas of a paragraph. This option is correct because it summarizes the paragraph's key points and provides a logical, thematic conclusion that reinforces the central idea.",
+              "B": "Correctly answering the item requires the ability to identify a concluding sentence that logically and coherently summarizes the main ideas of a paragraph. This option is incorrect because it introduces a new topic unrelated to the paragraph's focus on dogs as pets.",
+              "C": "Correctly answering the item requires the ability to identify a concluding sentence that logically and coherently summarizes the main ideas of a paragraph. This option is incorrect because it introduces personal detail that does not connect to or conclude the paragraph's main ideas."
+            }
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3",
+            "interp_chosen": "Correctly answering the item requires the ability to identify a factual detail that supports an environmental benefit of recycling. This option is incorrect because it describes a feature of recycling bins, not a benefit to the Earth.",
+            "interp_others": {
+              "B": "Correctly answering the item requires the ability to identify a factual detail that supports an environmental benefit of recycling. This option is correct because it directly links recycling to environmental protection by preserving trees.",
+              "C": "Correctly answering the item requires the ability to identify a factual detail that supports an environmental benefit of recycling. This option is incorrect because it mentions a human error, not a positive impact on the Earth.",
+              "D": "Correctly answering the item requires the ability to identify a factual detail that supports an environmental benefit of recycling. This option is incorrect because it describes a schedule, not a benefit to the environment."
+            }
+          }
+        ]
+      }
+    },
+    "summaries": {
+      "forward": "The student demonstrates a strong and consistent ability to analyze narrative texts, infer character emotions and word meanings in context, and identify cause-and-effect relationships in both literary and natural science passages, showing precise comprehension of central themes, supporting details, and logical sequences. Key strengths include accurately inferring character emotions (e.g., Maya’s uncertainty), interpreting contextual vocabulary (e.g., \"fell over and over\"), recognizing cause-and-effect in both stories and science texts (e.g., beaver dam effects, water flow), and identifying factual, relevant scientific information (e.g., frog life cycle, underwater door function). The student struggles with identifying main ideas and central themes when options are presented as details rather than overarching messages, and makes errors in capitalization rules and selecting concluding sentences that logically summarize a paragraph. Additionally, the student incorrectly selects options that include unsupported details (e.g., beavers studying animals) or irrelevant specifics (e.g., recycling bin features), indicating difficulty in distinguishing between factual details and broader inferences.",
+      "forward_short": "The student demonstrates strong comprehension of narrative and scientific texts, including accurate inference of character emotions, contextual vocabulary, and cause-and-effect relationships, but struggles to identify main ideas when presented as details and often selects unsupported or irrelevant information due to difficulty distinguishing between factual details and broader themes.",
+      "forward_student": "You do a great job reading stories and science texts. You can figure out how characters feel, what words mean in context, and how things cause other things to happen. You can also find facts about frogs, beavers, and how water moves. Sometimes, you miss the big idea when the choices are just small details. You also need to watch capital letters and pick the right ending sentence to finish a paragraph. Keep working on that, and you’ll get even better!",
+      "gemma_forward": "Overall, this Grade 3 student demonstrates a remarkably strong and consistently accurate understanding of foundational English Language Arts and Literacy skills. The student consistently excels at identifying textual evidence to support answers, particularly when inferential reasoning and close reading are required, as evidenced by their correct responses regarding Maya’s emotional state, the chaotic kite movement, and the function of the underwater door. Furthermore, the student displays a solid grasp of cause-and-effect relationships and accurately utilizes transitional words like “so” to establish logical connections. However, the student occasionally struggles with synthesizing information to identify overarching themes or central ideas, frequently focusing on specific details rather than the broader message of a passage. Notably, the student also exhibits a need for more careful attention to detail regarding grammatical conventions, as demonstrated by the incorrect capitalization choices. Finally, while proficient in selecting relevant information, the student sometimes misses opportunities to connect details to broader concepts of environmental responsibility.",
+      "gemma_forward_short": "This Grade 3 student demonstrates a strong foundation in reading comprehension, particularly in identifying textual evidence and cause-and-effect relationships, while needing to develop their ability to synthesize information and consistently apply grammatical conventions.",
+      "gemma_forward_student": "You are doing a really great job with reading! You’re very good at finding clues in the story to answer questions, like understanding how Maya felt or what happened with the kite. You also do a good job showing how things are connected with words like “so.”  Sometimes, you need to think a little bigger about the whole story and what it means.  You can also work on being extra careful with your writing, especially with capitals. Keep practicing, and you’ll continue to grow as a reader and writer!"
+    },
+    "positions": {
+      "101": {
+        "forward": 0,
+        "reverse": 12,
+        "n_items": 13
+      },
+      "102": {
+        "forward": 1,
+        "reverse": 11,
+        "n_items": 13
+      },
+      "103": {
+        "forward": 2,
+        "reverse": 10,
+        "n_items": 13
+      },
+      "104": {
+        "forward": 3,
+        "reverse": 9,
+        "n_items": 13
+      },
+      "105": {
+        "forward": 4,
+        "reverse": 8,
+        "n_items": 13
+      },
+      "106": {
+        "forward": 5,
+        "reverse": 7,
+        "n_items": 13
+      },
+      "107": {
+        "forward": 6,
+        "reverse": 6,
+        "n_items": 13
+      },
+      "108": {
+        "forward": 7,
+        "reverse": 5,
+        "n_items": 13
+      },
+      "109": {
+        "forward": 8,
+        "reverse": 4,
+        "n_items": 13
+      },
+      "110": {
+        "forward": 9,
+        "reverse": 3,
+        "n_items": 13
+      },
+      "111": {
+        "forward": 10,
+        "reverse": 2,
+        "n_items": 13
+      },
+      "112": {
+        "forward": 11,
+        "reverse": 1,
+        "n_items": 13
+      },
+      "113": {
+        "forward": 12,
+        "reverse": 0,
+        "n_items": 13
+      }
+    },
+    "summary_item_order": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113"
+    ]
+  },
+  "S03": {
+    "Theta": -0.2314,
+    "Theta_G4": -0.2824,
+    "item_groups": {
+      "set1": {
+        "stim_id": "P1",
+        "items": [
+          {
+            "item_id": "101",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 4",
+            "interp_chosen": "Correctly answering the item requires the ability to identify the main idea and central theme of a narrative text by analyzing character actions, setting, and key events. This option is incorrect because the story focuses on the kite's performance and strength, not winning every contest or the importance of winning.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to identify the main idea and central theme of a narrative text by analyzing character actions, setting, and key events. This option is correct because the story emphasizes that Maya's simple red kite succeeded, showing that simplicity and strength matter more than appearance or complexity.",
+              "B": "Correctly answering the item requires the ability to identify the main idea and central theme of a narrative text by analyzing character actions, setting, and key events. This option is incorrect because the story does not state or imply that kites should always be shaped like animals; animal shapes are just one example.",
+              "D": "Correctly answering the item requires the ability to identify the main idea and central theme of a narrative text by analyzing character actions, setting, and key events. This option is incorrect because the story does not discuss weather or grandparents' knowledge of weather; it focuses on kite design and strength."
+            }
+          },
+          {
+            "item_id": "102",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1",
+            "interp_chosen": "Correctly answering the item requires the ability to infer character emotions from textual details and identify subtle emotional shifts in a narrative. This option is correct because Maya whispers 'Maybe we should go home,' showing doubt and uncertainty about her kite's appearance.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to infer character emotions from textual details and identify subtle emotional shifts in a narrative. This option is incorrect because the passage does not indicate excitement; Maya's reaction is hesitant, not enthusiastic.",
+              "C": "Correctly answering the item requires the ability to infer character emotions from textual details and identify subtle emotional shifts in a narrative. This option is incorrect because there is no evidence of anger in the passage; Maya's tone is quiet and thoughtful.",
+              "D": "Correctly answering the item requires the ability to infer character emotions from textual details and identify subtle emotional shifts in a narrative. This option is incorrect because the passage does not mention sleepiness; Maya is actively engaged in the kite contest."
+            }
+          },
+          {
+            "item_id": "103",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 5",
+            "interp_chosen": "Correctly answering the item requires the ability to infer the meaning of a word in context using vocabulary and comprehension skills from a narrative text. This option is correct because 'fell over and over' matches the description of kites losing balance and dropping in the story.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to infer the meaning of a word in context using vocabulary and comprehension skills from a narrative text. This option is incorrect because 'flew up quickly' contradicts the context of kites falling, not rising, after being affected by wind.",
+              "C": "Correctly answering the item requires the ability to infer the meaning of a word in context using vocabulary and comprehension skills from a narrative text. This option is incorrect because 'changed color' is not related to the action of kites moving in the wind or falling.",
+              "D": "Correctly answering the item requires the ability to infer the meaning of a word in context using vocabulary and comprehension skills from a narrative text. This option is incorrect because 'made a loud noise' is not described in the passage regarding the kites' movement or behavior."
+            }
+          },
+          {
+            "item_id": "104",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 1",
+            "interp_chosen": "Correctly answering the item requires the ability to infer central ideas and supporting details from a text to determine cause and effect. This option is correct because the text explicitly states that the kite needed to be strong, and it flew the longest due to that strength.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to infer central ideas and supporting details from a text to determine cause and effect. This option is incorrect because the passage does not state that Maya's kite was the biggest, and size is not linked to flight duration.",
+              "B": "Correctly answering the item requires the ability to infer central ideas and supporting details from a text to determine cause and effect. This option is incorrect because the kite's shape is not mentioned as a factor in how long it flew.",
+              "D": "Correctly answering the item requires the ability to infer central ideas and supporting details from a text to determine cause and effect. This option is incorrect because Grandpa did not hold the string; Maya held it, and the text does not link his action to flight duration."
+            }
+          }
+        ]
+      },
+      "set2": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "109",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 9",
+            "interp_chosen": "Correctly answering the item requires the ability to apply capitalization rules for proper nouns and the first word of a sentence. This option is correct because it capitalizes only the first word and the day of the week properly, following standard capitalization rules.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to apply capitalization rules for proper nouns and the first word of a sentence. This option is incorrect because 'monday' is not capitalized; days of the week should begin with a capital letter.",
+              "B": "Correctly answering the item requires the ability to apply capitalization rules for proper nouns and the first word of a sentence. This option is incorrect because 'Zoo' is capitalized incorrectly; only the first letter of a proper noun should be capitalized, not the entire word.",
+              "D": "Correctly answering the item requires the ability to apply capitalization rules for proper nouns and the first word of a sentence. This option is incorrect because 'we' is not capitalized at the beginning of the sentence."
+            }
+          }
+        ]
+      },
+      "set3": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "112",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 4, Target 3",
+            "interp_chosen": "Correctly answering the item requires the ability to evaluate sources based on their relevance and accuracy to a specific topic, such as biological growth processes. This option is incorrect because a fictional story about a talking frog prince lacks factual content about real frog growth.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to evaluate sources based on their relevance and accuracy to a specific topic, such as biological growth processes. This option is correct because it provides factual, science-based information about a frog's life cycle, directly relevant to the topic of growth.",
+              "B": "Correctly answering the item requires the ability to evaluate sources based on their relevance and accuracy to a specific topic, such as biological growth processes. This option is incorrect because a poem about a pond at night focuses on atmosphere and imagery, not biological growth processes.",
+              "C": "Correctly answering the item requires the ability to evaluate sources based on their relevance and accuracy to a specific topic, such as biological growth processes. This option is incorrect because a pet supply website offers commercial information, not reliable scientific details about frog development."
+            }
+          }
+        ]
+      },
+      "set4": {
+        "stim_id": "P2",
+        "items": [
+          {
+            "item_id": "105",
+            "student_response": "D",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 9",
+            "interp_chosen": "Correctly answering the item requires the ability to identify the central theme of a text by synthesizing key details and recognizing the overarching message. This option is incorrect because it is a general fact not central to the passage's main idea.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to identify the central theme of a text by synthesizing key details and recognizing the overarching message. This option is incorrect because it describes a detail, not the main idea of the passage.",
+              "B": "Correctly answering the item requires the ability to identify the central theme of a text by synthesizing key details and recognizing the overarching message. This option is correct because it summarizes the primary purpose of the passage: beavers' construction activities and their benefits to themselves and other animals.",
+              "C": "Correctly answering the item requires the ability to identify the central theme of a text by synthesizing key details and recognizing the overarching message. This option is incorrect because it misrepresents the passage, which states wolves and bears cannot enter the lodge, not that they hunt beavers."
+            }
+          },
+          {
+            "item_id": "106",
+            "student_response": "C",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8",
+            "interp_chosen": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is correct because the passage explicitly states the underwater door prevents wolves and bears from entering the lodge.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is incorrect because the passage does not mention temperature control or insulation as a reason for the underwater door.",
+              "B": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is incorrect because fish do not live in the lodge; the passage states fish live in the pond, not inside the lodge.",
+              "D": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is incorrect because the passage does not link the underwater door to food finding or foraging behavior."
+            }
+          },
+          {
+            "item_id": "107",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 1, Target 8",
+            "interp_chosen": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is correct because the passage explicitly states that the dam slows water and creates a deep pond.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is incorrect because building a dam does not cause the stream to dry up; instead, it slows water flow and creates a pond.",
+              "C": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is incorrect because the passage does not mention trees growing taller as a result of dam construction.",
+              "D": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context. This option is incorrect because the passage says fish live in the ponds, not that they leave the stream."
+            }
+          },
+          {
+            "item_id": "108",
+            "student_response": "C",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 1, Target 10",
+            "interp_chosen": "Correctly answering the item requires the ability to infer meaning from text and identify the cause-and-effect relationship between beaver actions and their impact on the environment. This option is incorrect because beavers use natural materials like branches and mud, not tools made by people, as stated in the passage.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to infer meaning from text and identify the cause-and-effect relationship between beaver actions and their impact on the environment. This option is correct because it accurately reflects the passage's explanation that beavers alter their environment in ways that benefit multiple species, aligning with the term 'ecosystem engineers'.",
+              "B": "Correctly answering the item requires the ability to infer meaning from text and identify the cause-and-effect relationship between beaver actions and their impact on the environment. This option is incorrect because the passage does not mention beavers studying other animals; this detail is not supported by the text.",
+              "D": "Correctly answering the item requires the ability to infer meaning from text and identify the cause-and-effect relationship between beaver actions and their impact on the environment. This option is incorrect because the passage states beavers build lodges for themselves and also create ponds that benefit other animals, not just themselves."
+            }
+          }
+        ]
+      },
+      "set5": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "110",
+            "student_response": "A",
+            "student_score": "Incorrect",
+            "claim_target": "Claim 2, Target 8",
+            "interp_chosen": "Correctly answering the item requires the ability to identify logical sequence and cause-and-effect relationships in simple narrative sentences. However indicates a contrast, which does not fit the logical flow of a sequence where planting follows buying seeds.",
+            "interp_others": {
+              "B": "Correctly answering the item requires the ability to identify logical sequence and cause-and-effect relationships in simple narrative sentences. Instead suggests a substitution, which contradicts the idea of Sam buying seeds after wanting to plant.",
+              "C": "Correctly answering the item requires the ability to identify logical sequence and cause-and-effect relationships in simple narrative sentences. So shows a cause-and-effect relationship, logically connecting the desire to plant with the action of buying seeds.",
+              "D": "Correctly answering the item requires the ability to identify logical sequence and cause-and-effect relationships in simple narrative sentences. Because implies a reason for wanting to plant, which does not connect to the action of buying seeds in the sequence."
+            }
+          }
+        ]
+      },
+      "set6": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "111",
+            "student_response": "A",
+            "student_score": "Correct",
+            "claim_target": "Claim 2, Target 1",
+            "interp_chosen": "Correctly answering the item requires the ability to identify a concluding sentence that logically and coherently summarizes the main ideas of a paragraph. This option is correct because it summarizes the paragraph's key points and provides a logical, thematic conclusion that reinforces the central idea.",
+            "interp_others": {
+              "B": "Correctly answering the item requires the ability to identify a concluding sentence that logically and coherently summarizes the main ideas of a paragraph. This option is incorrect because it introduces a new topic unrelated to the paragraph's focus on dogs as pets.",
+              "C": "Correctly answering the item requires the ability to identify a concluding sentence that logically and coherently summarizes the main ideas of a paragraph. This option is incorrect because it introduces personal detail that does not connect to or conclude the paragraph's main ideas.",
+              "D": "Correctly answering the item requires the ability to identify a concluding sentence that logically and coherently summarizes the main ideas of a paragraph. This option is incorrect because it provides irrelevant, specific detail that does not extend or conclude the paragraph's central argument."
+            }
+          }
+        ]
+      },
+      "set7": {
+        "stim_id": null,
+        "items": [
+          {
+            "item_id": "113",
+            "student_response": "B",
+            "student_score": "Correct",
+            "claim_target": "Claim 4, Target 3",
+            "interp_chosen": "Correctly answering the item requires the ability to identify a factual detail that supports an environmental benefit of recycling. This option is correct because it directly links recycling to environmental protection by preserving trees.",
+            "interp_others": {
+              "A": "Correctly answering the item requires the ability to identify a factual detail that supports an environmental benefit of recycling. This option is incorrect because it describes a feature of recycling bins, not a benefit to the Earth.",
+              "C": "Correctly answering the item requires the ability to identify a factual detail that supports an environmental benefit of recycling. This option is incorrect because it mentions a human error, not a positive impact on the Earth.",
+              "D": "Correctly answering the item requires the ability to identify a factual detail that supports an environmental benefit of recycling. This option is incorrect because it describes a schedule, not a benefit to the environment."
+            }
+          }
+        ]
+      }
+    },
+    "summaries": {
+      "forward": "The student demonstrates a strong, consistent command of narrative comprehension, inference, and cause-and-effect reasoning in both literary and natural science contexts, with particularly accurate identification of character emotions, central themes, and textual details related to kites, beavers, and environmental systems. Key strengths include the ability to infer character emotions (e.g., Maya’s uncertainty), interpret word meanings in context (e.g., \"fell over and over\"), identify cause-and-effect relationships in both narrative and science texts, and apply capitalization rules correctly. The student also effectively synthesizes central ideas and identifies logical sequences and concluding sentences that cohere with paragraph themes. However, they occasionally select incorrect options when distinguishing between central themes and general facts, and show a misunderstanding of cause-and-effect in narrative sequences (e.g., planting before buying seeds), indicating some difficulty with logical flow. There is limited evidence of struggle with source evaluation, where the student correctly identified a fictional story as lacking factual accuracy, suggesting a solid grasp of relevance and factual content.",
+      "forward_short": "The student demonstrates strong narrative comprehension, inference, and cause-and-effect reasoning, particularly in identifying character emotions and central themes, but occasionally struggles with logical sequence and distinguishing between central themes and general facts.",
+      "forward_student": "You do a great job reading stories and understanding what happens in them. You can tell how characters feel, like when Maya is unsure, and you can find the main idea of a story. You also understand cause and effect, like how one thing leads to another in both stories and science. You know when to use capital letters and can find details that match the main point. Sometimes you pick the wrong answer when choosing between a main idea and a simple fact, and you still need to work on the order of events in a story. But you’re doing well overall and keep getting better!",
+      "gemma_forward": "Overall, this Grade 3 student demonstrated a remarkably strong and consistently accurate understanding of foundational English Language Arts and Literacy skills. The student consistently excelled at tasks requiring close reading, inferential reasoning, and the ability to extract precise details from narrative and nonfiction passages, particularly when directly supported by textual evidence. Notably, the student demonstrated a keen aptitude for identifying character emotions, determining word meanings within context, recognizing cause-and-effect relationships, and correctly applying capitalization rules. However, the student occasionally struggled with synthesizing information to articulate overarching themes or central ideas, sometimes focusing on supporting details rather than the core message. Furthermore, the student exhibited a slight hesitancy in applying transitional words to establish logical connections between ideas, and appeared less adept at evaluating sources for research purposes.",
+      "gemma_forward_short": "This Grade 3 student consistently demonstrates a strong foundation in reading comprehension, including detailed analysis and accurate application of grammar rules, while needing further development in synthesizing information to identify central themes and evaluating sources for research.",
+      "gemma_forward_student": "You did a really great job with reading! You understand stories very well and can find important details in them. You’re also really good at figuring out how characters feel and understanding what words mean when you read them. You’re strong at seeing how things happen one after another. Sometimes, you need to think a little more about the main idea of a story – it’s like finding the most important part. Also, you can work on using words like ‘and’ and ‘because’ to connect your ideas better. Keep practicing, and you’ll continue to grow!"
+    },
+    "positions": {
+      "101": {
+        "forward": 0,
+        "reverse": 12,
+        "n_items": 13
+      },
+      "102": {
+        "forward": 1,
+        "reverse": 11,
+        "n_items": 13
+      },
+      "103": {
+        "forward": 2,
+        "reverse": 10,
+        "n_items": 13
+      },
+      "104": {
+        "forward": 3,
+        "reverse": 9,
+        "n_items": 13
+      },
+      "105": {
+        "forward": 4,
+        "reverse": 8,
+        "n_items": 13
+      },
+      "106": {
+        "forward": 5,
+        "reverse": 7,
+        "n_items": 13
+      },
+      "107": {
+        "forward": 6,
+        "reverse": 6,
+        "n_items": 13
+      },
+      "108": {
+        "forward": 7,
+        "reverse": 5,
+        "n_items": 13
+      },
+      "109": {
+        "forward": 8,
+        "reverse": 4,
+        "n_items": 13
+      },
+      "110": {
+        "forward": 9,
+        "reverse": 3,
+        "n_items": 13
+      },
+      "111": {
+        "forward": 10,
+        "reverse": 2,
+        "n_items": 13
+      },
+      "112": {
+        "forward": 11,
+        "reverse": 1,
+        "n_items": 13
+      },
+      "113": {
+        "forward": 12,
+        "reverse": 0,
+        "n_items": 13
+      }
+    },
+    "summary_item_order": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113"
+    ]
+  }
+}

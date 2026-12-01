@@ -4,7 +4,7 @@ Step 2: write student summaries and check what they represent.
 Run from the repository root after examples/01_interpretations.py:
     python examples/02_summaries.py
 
-Summaries are cached in outputs/summary_cache.json, so a rerun, or a later step
+Summaries are cached in examples/example_output/summary_cache.json, so a rerun, or a later step
 that needs the same summary, does not write it again.
 
 Start small. With MAX_STUDENTS = 3 the whole script checks every step on real
@@ -18,7 +18,7 @@ from iit.similarity import BERTScoreJudge
 
 SUBJECT = "English Language Arts and Literacy"
 GRADE = "Grade 3"
-OUT = "outputs"
+OUT = "examples/example_output"
 CACHE = f"{OUT}/summary_cache.json"
 MAX_STUDENTS = 3            # None for all students
 

@@ -18,16 +18,25 @@ default), every judgment is made in both presentation orders.
         p_target = 1 / (1 + exp(-adv)),  and the target wins when adv > 0
 
     With text answers (a model that does not return log-probabilities), both
-    orders are run and saved, but the result comes from one order chosen at
-    random. Position bias then adds noise instead of a systematic error.
-    orders_agree shows whether the two orders gave the same choice.
+    orders are run, and the judge's text_orders setting decides what is kept.
+
+        "separate" (default)   each order is saved as its own judgment, so every
+                               pair gives two rows with a 0/1 result each
+        "random"               one row per pair, with the result from one order
+                               chosen at random
+
+    Either way, position bias adds noise rather than a systematic error, and
+    orders_agree shows whether the two orders gave the same choice. Set
+    text_orders when creating the model, for example
+    APILLM("gpt-6-luna", text_orders="random").
 
 With debias=False, only one order is run, chosen at random. Position bias is
 neither removed nor measured.
 
 Every result is saved with enough detail to re-analyze it with another
 debiasing procedure: the label log-probabilities of both orders, or the raw
-answers and votes of both orders.
+answers and votes of both orders. Analysis code adds results to its rows with
+expand(), which turns a separate-orders result into one row per order.
 
 Random choices of order come from rng. The analysis functions build it from
 their seed argument, so results are reproducible.
@@ -49,6 +58,23 @@ _notices = set()
 
 def _uses_logprobs(judge):
     return getattr(judge, "uses_logprobs", True)
+
+
+def _text_orders(judge, text_orders):
+    mode = text_orders or getattr(judge, "text_orders", "separate")
+    if mode not in ("separate", "random"):
+        raise ValueError('text_orders must be "separate" or "random"')
+    return mode
+
+
+def expand(base, result):
+    """
+    Rows for one judgment: base (the columns describing what was judged) joined
+    with the result of pairwise or rotated_choice. A result saved with separate
+    orders gives one row per order.
+    """
+    parts = result.get("separate_rows") if isinstance(result, dict) else None
+    return [{**base, **r} for r in parts] if parts else [{**base, **result}]
 
 
 # ---------------------------------------------------------------------------
@@ -86,14 +112,20 @@ def _notice(key, text):
 
 def _no_logprobs_warning(judge, seed):
     name = getattr(judge, "model_id", type(judge).__name__)
+    if _text_orders(judge, None) == "separate":
+        use = """    - Each order is saved as its own judgment (text_orders="separate"), so every
+      pair gives two rows, told apart by order_used. Position bias is not
+      removed, but it pulls the two rows in opposite directions."""
+    else:
+        use = f"""    - Each judgment's result comes from ONE order, chosen at random (seed {seed})
+      (text_orders="random"). Position bias is not removed. It adds noise."""
     _notice("no_logprobs", f"""
   WARNING  Log-probabilities could not be read from {name}.
   Debiasing with log-probabilities is not possible, so judgments are made from
   the model's text answers instead.
-    - Both presentation orders are still run, and both are saved
+    - Both presentation orders are run, and both answers are saved
       (answer_1, answer_2, vote_1, vote_2).
-    - Each judgment's result comes from ONE order, chosen at random (seed {seed}).
-      Position bias is therefore not removed. It adds noise to the results.
+{use}
     - orders_agree records whether the two orders gave the same choice. A low
       agreement rate means the judge is strongly influenced by position, and the
       results are less precise.
@@ -109,13 +141,18 @@ def _no_logprobs_warning(judge, seed):
 # ---------------------------------------------------------------------------
 
 def pairwise(judge, build, target, other, labels=("1", "2"), debias=True, rng=None,
-             seed=0, answer_tokens=16):
+             seed=0, answer_tokens=16, text_orders=None):
     """
     judge   a LocalLLM or APILLM
     build   build(text_1, text_2) returns the prompt with text_1 in slot 1
     rng     random.Random used to choose orders. Analysis functions pass one
             built from their seed. Without one, a shared stream seeded with 0 is
             used. seed is only used in warning text.
+    text_orders  "separate" or "random", for text answers. By default the
+            judge's own text_orders setting is used.
+
+    Returns one result, or with separate orders {"separate_rows": [...]}. Use
+    expand() to turn either into rows.
     """
     rng = rng or _DEFAULT_RNG
     if _uses_logprobs(judge):
@@ -124,7 +161,8 @@ def pairwise(judge, build, target, other, labels=("1", "2"), debias=True, rng=No
         except LogprobsUnavailable:
             if debias:
                 _no_logprobs_warning(judge, seed)
-    return _pairwise_text(judge, build, target, other, labels, debias, rng, answer_tokens)
+    return _pairwise_text(judge, build, target, other, labels, debias, rng, answer_tokens,
+                          _text_orders(judge, text_orders))
 
 
 def _pairwise_logprobs(judge, build, target, other, labels, debias, rng):
@@ -154,7 +192,7 @@ def _pairwise_logprobs(judge, build, target, other, labels, debias, rng):
     return row
 
 
-def _pairwise_text(judge, build, target, other, labels, debias, rng, answer_tokens):
+def _pairwise_text(judge, build, target, other, labels, debias, rng, answer_tokens, text_orders):
     """vote_k is 1 if order k chose the target, 0 if it chose the other, None if unreadable."""
     row = {"mode": "text", "debiased": int(debias),
            "answer_1": None, "choice_1": None, "vote_1": None,
@@ -167,21 +205,27 @@ def _pairwise_text(judge, build, target, other, labels, debias, rng, answer_toke
         target_label = labels[0] if o == 1 else labels[1]
         row[f"answer_{o}"], row[f"choice_{o}"] = text, choice
         row[f"vote_{o}"] = None if choice is None else int(choice == target_label)
-    v = row[f"vote_{used}"]
-    row["order_used"] = used
+    row["text_orders"] = text_orders if debias else "single"
     row["orders_agree"] = (None if not debias or row["vote_1"] is None or row["vote_2"] is None
                            else int(row["vote_1"] == row["vote_2"]))
-    row["target_wins"] = float("nan") if v is None else float(v)
-    row["p_target"] = row["target_wins"]
-    row["target_adv"] = float("nan") if v is None else (1.0 if v else -1.0)
-    return row
+
+    def result(o):
+        v = row[f"vote_{o}"]
+        win = float("nan") if v is None else float(v)
+        return {**row, "order_used": o, "target_wins": win, "p_target": win,
+                "target_adv": float("nan") if v is None else (1.0 if v else -1.0)}
+
+    if debias and text_orders == "separate":
+        return {"separate_rows": [result(1), result(2)]}
+    return result(used)
 
 
 # ---------------------------------------------------------------------------
 # Choice among options
 # ---------------------------------------------------------------------------
 
-def rotated_choice(judge, build, options, debias=True, rng=None, seed=0, answer_tokens=16):
+def rotated_choice(judge, build, options, debias=True, rng=None, seed=0, answer_tokens=16,
+                   text_orders=None):
     """
     options   [(option_name, option_text), ...] in their original order
     build     build([(letter, text), ...]) returns the prompt for one rotation
@@ -189,6 +233,8 @@ def rotated_choice(judge, build, options, debias=True, rng=None, seed=0, answer_
     Returns {"probs": {option_name: p} or None if unreadable, "by_rotation": [...],
     "rotation_used": ..., "mode": ...}. by_rotation holds the log-probability of
     each option, or the raw answer and option chosen, for every rotation run.
+    With text answers and separate orders, every rotation is its own result,
+    returned as {"separate_rows": [...]}. Use expand() to turn either into rows.
     """
     rng = rng or _DEFAULT_RNG
     k = len(options)
@@ -224,14 +270,21 @@ def rotated_choice(judge, build, options, debias=True, rng=None, seed=0, answer_
         text = judge.generate(prompt(r), max_new_tokens=answer_tokens)
         c = parse_label(text, letters)
         by_rot[r] = {"answer": text, "choice": rotations[r][letters.index(c)][0] if c else None}
-    chosen = by_rot[used]["choice"]
-    probs = None if chosen is None else {name: float(name == chosen) for name, _ in options}
     agree = None
     if debias:
         picks = [b["choice"] for b in by_rot]
         agree = None if None in picks else int(len(set(picks)) == 1)
-    return {"mode": "text", "debiased": int(debias), "probs": probs, "rotation_used": used,
-            "rotations_agree": agree, "by_rotation": by_rot}
+    mode = _text_orders(judge, text_orders) if debias else "single"
+
+    def result(r):
+        chosen = by_rot[r]["choice"]
+        probs = None if chosen is None else {name: float(name == chosen) for name, _ in options}
+        return {"mode": "text", "debiased": int(debias), "text_orders": mode, "probs": probs,
+                "rotation_used": r, "rotations_agree": agree, "by_rotation": by_rot}
+
+    if mode == "separate":
+        return {"separate_rows": [result(r) for r in range(k)]}
+    return result(used)
 
 
 # ---------------------------------------------------------------------------

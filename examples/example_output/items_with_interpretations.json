@@ -1,0 +1,795 @@
+{
+  "101": {
+    "item_id": "101",
+    "subject": "ELA",
+    "grade": 3,
+    "item_type": "MC",
+    "claim": 1,
+    "claim2_category": null,
+    "target": 4,
+    "dok": 2,
+    "evidence_statement": "The student will determine the central message of a literary text using key details.",
+    "stim_id": "P1",
+    "stim": "The Kite Contest\n\nMaya and her grandfather spent all Saturday building a kite for the town contest. They used thin sticks, bright red paper, and a long tail made from old ribbons. When they reached the field, Maya saw kites shaped like dragons and fish. Her plain red kite looked small next to them.\n\n\"Maybe we should go home,\" Maya whispered.\n\nGrandpa smiled. \"A kite does not need to be fancy. It needs to be strong.\"\n\nWhen the whistle blew, a gust of wind swept across the field. Many of the fancy kites twisted and tumbled to the ground. Maya's kite climbed higher and higher, its ribbon tail dancing in the sky. Maya held the string tightly and laughed.\n\nAt the end of the day, the judges gave Maya a ribbon for the kite that flew the longest. Maya tied the ribbon to the kite's tail. \"Now it is even stronger,\" she said.",
+    "prompt": "What is the central message of the story?",
+    "correct_option": "A",
+    "options": [
+      {
+        "name": "A",
+        "text": "Something simple can be just as good as something fancy.",
+        "is_correct": true,
+        "rationale": "This option is correct because Maya's plain kite outlasts the fancy kites, which shows that simple things can succeed."
+      },
+      {
+        "name": "B",
+        "text": "Kites should always be shaped like animals.",
+        "is_correct": false,
+        "rationale": "This option is incorrect because the animal-shaped kites fall, so the story does not support this idea."
+      },
+      {
+        "name": "C",
+        "text": "It is important to win every contest.",
+        "is_correct": false,
+        "rationale": "This option is incorrect because the story focuses on strength over appearance, not on winning."
+      },
+      {
+        "name": "D",
+        "text": "Grandparents know the most about the weather.",
+        "is_correct": false,
+        "rationale": "This option is incorrect because Grandpa's advice is about how the kite is built, not about the weather."
+      }
+    ],
+    "interpretations": {
+      "qwen": {
+        "skills": "Correctly answering the item requires the ability to identify the main idea and central theme of a narrative text by analyzing character actions, setting, and key events.",
+        "options": {
+          "A": "This option is correct because the story emphasizes that Maya's simple red kite succeeded, showing that simplicity and strength matter more than appearance or complexity.",
+          "B": "This option is incorrect because the story does not state or imply that kites should always be shaped like animals; animal shapes are just one example.",
+          "C": "This option is incorrect because the story focuses on the kite's performance and strength, not winning every contest or the importance of winning.",
+          "D": "This option is incorrect because the story does not discuss weather or grandparents' knowledge of weather; it focuses on kite design and strength."
+        }
+      },
+      "gemma": {
+        "skills": "Correctly answering the item requires the ability to identify the overarching theme or moral of a narrative text through close reading and analysis of character actions and events.",
+        "options": {
+          "A": "This option is correct because it accurately reflects the story's emphasis on the value of simplicity and functionality over elaborate design, aligning with Maya and Grandpa's perspective.",
+          "B": "This option is incorrect because the story does not focus on the shape of kites, but rather on their construction and performance.",
+          "C": "This option is incorrect because the story does not present winning as a primary goal, and Maya's success is based on her kite's flight, not a competition.",
+          "D": "This option is incorrect because the story does not provide any information about the weather or Grandpa's knowledge of it."
+        }
+      }
+    }
+  },
+  "102": {
+    "item_id": "102",
+    "subject": "ELA",
+    "grade": 3,
+    "item_type": "MC",
+    "claim": 1,
+    "claim2_category": null,
+    "target": 1,
+    "dok": 2,
+    "evidence_statement": "The student will make an inference about a character's feelings using details from the text.",
+    "stim_id": "P1",
+    "stim": "The Kite Contest\n\nMaya and her grandfather spent all Saturday building a kite for the town contest. They used thin sticks, bright red paper, and a long tail made from old ribbons. When they reached the field, Maya saw kites shaped like dragons and fish. Her plain red kite looked small next to them.\n\n\"Maybe we should go home,\" Maya whispered.\n\nGrandpa smiled. \"A kite does not need to be fancy. It needs to be strong.\"\n\nWhen the whistle blew, a gust of wind swept across the field. Many of the fancy kites twisted and tumbled to the ground. Maya's kite climbed higher and higher, its ribbon tail dancing in the sky. Maya held the string tightly and laughed.\n\nAt the end of the day, the judges gave Maya a ribbon for the kite that flew the longest. Maya tied the ribbon to the kite's tail. \"Now it is even stronger,\" she said.",
+    "prompt": "How does Maya feel when she first arrives at the field?",
+    "correct_option": "B",
+    "options": [
+      {
+        "name": "A",
+        "text": "excited",
+        "is_correct": false,
+        "rationale": "This option is incorrect because Maya whispers that they should go home, which does not show excitement."
+      },
+      {
+        "name": "B",
+        "text": "unsure",
+        "is_correct": true,
+        "rationale": "This option is correct because Maya compares her kite to the fancy ones and wants to go home."
+      },
+      {
+        "name": "C",
+        "text": "angry",
+        "is_correct": false,
+        "rationale": "This option is incorrect because nothing in the story shows Maya is angry."
+      },
+      {
+        "name": "D",
+        "text": "sleepy",
+        "is_correct": false,
+        "rationale": "This option is incorrect because the story gives no detail about Maya being tired."
+      }
+    ],
+    "interpretations": {
+      "qwen": {
+        "skills": "Correctly answering the item requires the ability to infer character emotions from textual details and identify subtle emotional shifts in a narrative.",
+        "options": {
+          "A": "This option is incorrect because the passage does not indicate excitement; Maya's reaction is hesitant, not enthusiastic.",
+          "B": "This option is correct because Maya whispers 'Maybe we should go home,' showing doubt and uncertainty about her kite's appearance.",
+          "C": "This option is incorrect because there is no evidence of anger in the passage; Maya's tone is quiet and thoughtful.",
+          "D": "This option is incorrect because the passage does not mention sleepiness; Maya is actively engaged in the kite contest."
+        }
+      },
+      "gemma": {
+        "skills": "Correctly answering the item requires the ability to identify and articulate a character's emotional state based on textual evidence and inferential reasoning.",
+        "options": {
+          "A": "This option is incorrect because the passage describes Maya's initial feeling of disappointment and self-doubt, not excitement.",
+          "B": "This option is correct because the passage explicitly states Maya whispers, indicating uncertainty and a desire to leave due to the appearance of other kites.",
+          "C": "This option is incorrect because the passage does not suggest Maya feels angry; she expresses concern about her kite's appearance.",
+          "D": "This option is incorrect because the passage describes an active event (the kite contest) and does not mention Maya feeling sleepy."
+        }
+      }
+    }
+  },
+  "103": {
+    "item_id": "103",
+    "subject": "ELA",
+    "grade": 3,
+    "item_type": "MC",
+    "claim": 1,
+    "claim2_category": null,
+    "target": 5,
+    "dok": 1,
+    "evidence_statement": "The student will determine the meaning of a word using context clues in a literary text.",
+    "stim_id": "P1",
+    "stim": "The Kite Contest\n\nMaya and her grandfather spent all Saturday building a kite for the town contest. They used thin sticks, bright red paper, and a long tail made from old ribbons. When they reached the field, Maya saw kites shaped like dragons and fish. Her plain red kite looked small next to them.\n\n\"Maybe we should go home,\" Maya whispered.\n\nGrandpa smiled. \"A kite does not need to be fancy. It needs to be strong.\"\n\nWhen the whistle blew, a gust of wind swept across the field. Many of the fancy kites twisted and tumbled to the ground. Maya's kite climbed higher and higher, its ribbon tail dancing in the sky. Maya held the string tightly and laughed.\n\nAt the end of the day, the judges gave Maya a ribbon for the kite that flew the longest. Maya tied the ribbon to the kite's tail. \"Now it is even stronger,\" she said.",
+    "prompt": "In the story, what does the word \"tumbled\" mean?",
+    "correct_option": "B",
+    "options": [
+      {
+        "name": "A",
+        "text": "flew up quickly",
+        "is_correct": false,
+        "rationale": "This option is incorrect because the kites are falling to the ground, not rising."
+      },
+      {
+        "name": "B",
+        "text": "fell over and over",
+        "is_correct": true,
+        "rationale": "This option is correct because the fancy kites twisted and fell to the ground."
+      },
+      {
+        "name": "C",
+        "text": "changed color",
+        "is_correct": false,
+        "rationale": "This option is incorrect because the sentence describes movement, not color."
+      },
+      {
+        "name": "D",
+        "text": "made a loud noise",
+        "is_correct": false,
+        "rationale": "This option is incorrect because the sentence does not describe a sound."
+      }
+    ],
+    "interpretations": {
+      "qwen": {
+        "skills": "Correctly answering the item requires the ability to infer the meaning of a word in context using vocabulary and comprehension skills from a narrative text.",
+        "options": {
+          "A": "This option is incorrect because 'flew up quickly' contradicts the context of kites falling, not rising, after being affected by wind.",
+          "B": "This option is correct because 'fell over and over' matches the description of kites losing balance and dropping in the story.",
+          "C": "This option is incorrect because 'changed color' is not related to the action of kites moving in the wind or falling.",
+          "D": "This option is incorrect because 'made a loud noise' is not described in the passage regarding the kites' movement or behavior."
+        }
+      },
+      "gemma": {
+        "skills": "Correctly answering the item requires the ability to determine the precise meaning of a word within the context of a narrative, utilizing vocabulary knowledge and inferential reasoning.",
+        "options": {
+          "A": "This option is incorrect because it describes upward movement, which is the opposite of the action described in the passage.",
+          "B": "This option is correct because it accurately describes the chaotic, uncontrolled falling motion of the kites as they were affected by the wind.",
+          "C": "This option is incorrect because the passage focuses on the kites' movement, not their appearance or color.",
+          "D": "This option is incorrect because the passage describes a quiet, controlled flight, not a noisy event."
+        }
+      }
+    }
+  },
+  "104": {
+    "item_id": "104",
+    "subject": "ELA",
+    "grade": 3,
+    "item_type": "MC",
+    "claim": 1,
+    "claim2_category": null,
+    "target": 1,
+    "dok": 2,
+    "evidence_statement": "The student will use key details to explain why an event in a story happens.",
+    "stim_id": "P1",
+    "stim": "The Kite Contest\n\nMaya and her grandfather spent all Saturday building a kite for the town contest. They used thin sticks, bright red paper, and a long tail made from old ribbons. When they reached the field, Maya saw kites shaped like dragons and fish. Her plain red kite looked small next to them.\n\n\"Maybe we should go home,\" Maya whispered.\n\nGrandpa smiled. \"A kite does not need to be fancy. It needs to be strong.\"\n\nWhen the whistle blew, a gust of wind swept across the field. Many of the fancy kites twisted and tumbled to the ground. Maya's kite climbed higher and higher, its ribbon tail dancing in the sky. Maya held the string tightly and laughed.\n\nAt the end of the day, the judges gave Maya a ribbon for the kite that flew the longest. Maya tied the ribbon to the kite's tail. \"Now it is even stronger,\" she said.",
+    "prompt": "Why did Maya's kite fly the longest?",
+    "correct_option": "C",
+    "options": [
+      {
+        "name": "A",
+        "text": "It was the biggest kite.",
+        "is_correct": false,
+        "rationale": "This option is incorrect because Maya's kite looked small next to the others."
+      },
+      {
+        "name": "B",
+        "text": "It was shaped like a dragon.",
+        "is_correct": false,
+        "rationale": "This option is incorrect because the dragon kites were the fancy ones, and Maya's kite was plain."
+      },
+      {
+        "name": "C",
+        "text": "It was built to be strong.",
+        "is_correct": true,
+        "rationale": "This option is correct because Grandpa says a kite needs to be strong, and Maya's kite stays up when the others fall."
+      },
+      {
+        "name": "D",
+        "text": "Grandpa held the string.",
+        "is_correct": false,
+        "rationale": "This option is incorrect because the story says Maya held the string."
+      }
+    ],
+    "interpretations": {
+      "qwen": {
+        "skills": "Correctly answering the item requires the ability to infer central ideas and supporting details from a text to determine cause and effect.",
+        "options": {
+          "A": "This option is incorrect because the passage does not state that Maya's kite was the biggest, and size is not linked to flight duration.",
+          "B": "This option is incorrect because the kite's shape is not mentioned as a factor in how long it flew.",
+          "C": "This option is correct because the text explicitly states that the kite needed to be strong, and it flew the longest due to that strength.",
+          "D": "This option is incorrect because Grandpa did not hold the string; Maya held it, and the text does not link his action to flight duration."
+        }
+      },
+      "gemma": {
+        "skills": "Correctly answering the item requires the ability to identify the central cause-and-effect relationship within a narrative passage and select the most relevant supporting detail.",
+        "options": {
+          "A": "This option is incorrect because the passage explicitly states the kite's size was not a factor in its flight duration.",
+          "B": "This option is incorrect because the passage describes the kites' shapes as irrelevant to their performance during the contest.",
+          "C": "This option is correct because the passage directly attributes Maya's kite's success to its construction being 'strong,' establishing a cause-and-effect relationship.",
+          "D": "This option is incorrect because the passage focuses on Maya's actions and the kite's design, not her grandfather's role in holding the string."
+        }
+      }
+    }
+  },
+  "105": {
+    "item_id": "105",
+    "subject": "ELA",
+    "grade": 3,
+    "item_type": "MC",
+    "claim": 1,
+    "claim2_category": null,
+    "target": 9,
+    "dok": 2,
+    "evidence_statement": "The student will determine the main idea of an informational text.",
+    "stim_id": "P2",
+    "stim": "How Beavers Build\n\nBeavers are some of nature's best builders. They live near streams and ponds in many parts of North America.\n\nA beaver has large front teeth that never stop growing. It uses these teeth to cut down small trees. Then it drags the branches into the water.\n\nBeavers build dams by stacking branches, rocks, and mud across a stream. The dam slows the water and makes a deep pond. In the middle of the pond, beavers build a home called a lodge. The door of the lodge is underwater, so wolves and bears cannot get inside easily.\n\nBeaver dams help other animals, too. Fish, frogs, and ducks live in the ponds that beavers make. That is why some scientists call beavers \"ecosystem engineers.\"",
+    "prompt": "What is the main idea of the passage?",
+    "correct_option": "B",
+    "options": [
+      {
+        "name": "A",
+        "text": "Beavers have teeth that keep growing.",
+        "is_correct": false,
+        "rationale": "This option is incorrect because it is one detail, not the main idea of the whole passage."
+      },
+      {
+        "name": "B",
+        "text": "Beavers build dams and lodges that help them and other animals.",
+        "is_correct": true,
+        "rationale": "This option is correct because most of the passage explains what beavers build and how it helps animals."
+      },
+      {
+        "name": "C",
+        "text": "Wolves and bears hunt beavers.",
+        "is_correct": false,
+        "rationale": "This option is incorrect because predators are mentioned only once as a detail."
+      },
+      {
+        "name": "D",
+        "text": "Ponds are found in North America.",
+        "is_correct": false,
+        "rationale": "This option is incorrect because it is a minor detail about where beavers live."
+      }
+    ],
+    "interpretations": {
+      "qwen": {
+        "skills": "Correctly answering the item requires the ability to identify the central theme of a text by synthesizing key details and recognizing the overarching message.",
+        "options": {
+          "A": "This option is incorrect because it describes a detail, not the main idea of the passage.",
+          "B": "This option is correct because it summarizes the primary purpose of the passage: beavers' construction activities and their benefits to themselves and other animals.",
+          "C": "This option is incorrect because it misrepresents the passage, which states wolves and bears cannot enter the lodge, not that they hunt beavers.",
+          "D": "This option is incorrect because it is a general fact not central to the passage's main idea."
+        }
+      },
+      "gemma": {
+        "skills": "Correctly answering the item requires the ability to synthesize information from the passage to identify the overarching point and articulate it concisely.",
+        "options": {
+          "A": "This option is incorrect because it focuses on a specific detail (growing teeth) and does not represent the central theme of the passage.",
+          "B": "This option is correct because it accurately summarizes the passage's primary focus: beavers' construction activities and their positive impact on the environment.",
+          "C": "This option is incorrect because it introduces a predator-prey relationship that is not discussed in the passage and distracts from the main idea.",
+          "D": "This option is incorrect because while true, it's a supporting detail about beaver habitat and doesn't capture the passage's core message."
+        }
+      }
+    }
+  },
+  "106": {
+    "item_id": "106",
+    "subject": "ELA",
+    "grade": 3,
+    "item_type": "MC",
+    "claim": 1,
+    "claim2_category": null,
+    "target": 8,
+    "dok": 1,
+    "evidence_statement": "The student will identify key details that answer a question about an informational text.",
+    "stim_id": "P2",
+    "stim": "How Beavers Build\n\nBeavers are some of nature's best builders. They live near streams and ponds in many parts of North America.\n\nA beaver has large front teeth that never stop growing. It uses these teeth to cut down small trees. Then it drags the branches into the water.\n\nBeavers build dams by stacking branches, rocks, and mud across a stream. The dam slows the water and makes a deep pond. In the middle of the pond, beavers build a home called a lodge. The door of the lodge is underwater, so wolves and bears cannot get inside easily.\n\nBeaver dams help other animals, too. Fish, frogs, and ducks live in the ponds that beavers make. That is why some scientists call beavers \"ecosystem engineers.\"",
+    "prompt": "Why is the door of the lodge underwater?",
+    "correct_option": "C",
+    "options": [
+      {
+        "name": "A",
+        "text": "to keep the lodge warm",
+        "is_correct": false,
+        "rationale": "This option is incorrect because the passage does not connect the door to warmth."
+      },
+      {
+        "name": "B",
+        "text": "so fish can swim inside",
+        "is_correct": false,
+        "rationale": "This option is incorrect because the passage says fish live in the pond, not in the lodge."
+      },
+      {
+        "name": "C",
+        "text": "to keep wolves and bears out",
+        "is_correct": true,
+        "rationale": "This option is correct because the passage states that wolves and bears cannot get inside easily."
+      },
+      {
+        "name": "D",
+        "text": "so the beaver can find food",
+        "is_correct": false,
+        "rationale": "This option is incorrect because the passage does not say the door helps the beaver find food."
+      }
+    ],
+    "interpretations": {
+      "qwen": {
+        "skills": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context.",
+        "options": {
+          "A": "This option is incorrect because the passage does not mention temperature control or insulation as a reason for the underwater door.",
+          "B": "This option is incorrect because fish do not live in the lodge; the passage states fish live in the pond, not inside the lodge.",
+          "C": "This option is correct because the passage explicitly states the underwater door prevents wolves and bears from entering the lodge.",
+          "D": "This option is incorrect because the passage does not link the underwater door to food finding or foraging behavior."
+        }
+      },
+      "gemma": {
+        "skills": "Correctly answering the item requires the ability to identify a specific detail from the passage and draw a logical inference about its purpose.",
+        "options": {
+          "A": "This option is incorrect because the passage states the lodge's underwater door serves as a defense mechanism, not a heating feature.",
+          "B": "This option is incorrect because the passage describes the lodge's design as a deterrent to predators, not a habitat for fish.",
+          "C": "This option is correct because the passage explicitly states the underwater door prevents wolves and bears from entering the lodge.",
+          "D": "This option is incorrect because the passage focuses on the lodge's construction and defensive qualities, not its role in providing food for the beaver."
+        }
+      }
+    }
+  },
+  "107": {
+    "item_id": "107",
+    "subject": "ELA",
+    "grade": 3,
+    "item_type": "MC",
+    "claim": 1,
+    "claim2_category": null,
+    "target": 8,
+    "dok": 2,
+    "evidence_statement": "The student will describe a cause and effect relationship in an informational text.",
+    "stim_id": "P2",
+    "stim": "How Beavers Build\n\nBeavers are some of nature's best builders. They live near streams and ponds in many parts of North America.\n\nA beaver has large front teeth that never stop growing. It uses these teeth to cut down small trees. Then it drags the branches into the water.\n\nBeavers build dams by stacking branches, rocks, and mud across a stream. The dam slows the water and makes a deep pond. In the middle of the pond, beavers build a home called a lodge. The door of the lodge is underwater, so wolves and bears cannot get inside easily.\n\nBeaver dams help other animals, too. Fish, frogs, and ducks live in the ponds that beavers make. That is why some scientists call beavers \"ecosystem engineers.\"",
+    "prompt": "What happens when beavers build a dam across a stream?",
+    "correct_option": "B",
+    "options": [
+      {
+        "name": "A",
+        "text": "The stream dries up.",
+        "is_correct": false,
+        "rationale": "This option is incorrect because the dam makes a deep pond, not a dry stream."
+      },
+      {
+        "name": "B",
+        "text": "The water slows and forms a deep pond.",
+        "is_correct": true,
+        "rationale": "This option is correct because the passage says the dam slows the water and makes a deep pond."
+      },
+      {
+        "name": "C",
+        "text": "The trees grow taller.",
+        "is_correct": false,
+        "rationale": "This option is incorrect because the passage says beavers cut down trees."
+      },
+      {
+        "name": "D",
+        "text": "The fish leave the stream.",
+        "is_correct": false,
+        "rationale": "This option is incorrect because the passage says fish live in the ponds beavers make."
+      }
+    ],
+    "interpretations": {
+      "qwen": {
+        "skills": "Correctly answering the item requires the ability to infer information from text and understand cause-and-effect relationships in a natural science context.",
+        "options": {
+          "A": "This option is incorrect because building a dam does not cause the stream to dry up; instead, it slows water flow and creates a pond.",
+          "B": "This option is correct because the passage explicitly states that the dam slows water and creates a deep pond.",
+          "C": "This option is incorrect because the passage does not mention trees growing taller as a result of dam construction.",
+          "D": "This option is incorrect because the passage says fish live in the ponds, not that they leave the stream."
+        }
+      },
+      "gemma": {
+        "skills": "Correctly answering the item requires the ability to identify and synthesize key information from a nonfiction passage to answer a literal comprehension question.",
+        "options": {
+          "A": "This option is incorrect because the passage states that dams slow the water, not cause it to dry up.",
+          "B": "This option is correct because the passage explicitly describes the process of dam construction, detailing how water slows and forms a pond.",
+          "C": "This option is incorrect because the passage focuses on dam construction and its impact on water flow, not tree growth.",
+          "D": "This option is incorrect because the passage indicates that beaver dams create habitats for fish, frogs, and ducks, not causing them to leave."
+        }
+      }
+    }
+  },
+  "108": {
+    "item_id": "108",
+    "subject": "ELA",
+    "grade": 3,
+    "item_type": "MC",
+    "claim": 1,
+    "claim2_category": null,
+    "target": 10,
+    "dok": 3,
+    "evidence_statement": "The student will interpret the meaning of a phrase using information from an informational text.",
+    "stim_id": "P2",
+    "stim": "How Beavers Build\n\nBeavers are some of nature's best builders. They live near streams and ponds in many parts of North America.\n\nA beaver has large front teeth that never stop growing. It uses these teeth to cut down small trees. Then it drags the branches into the water.\n\nBeavers build dams by stacking branches, rocks, and mud across a stream. The dam slows the water and makes a deep pond. In the middle of the pond, beavers build a home called a lodge. The door of the lodge is underwater, so wolves and bears cannot get inside easily.\n\nBeaver dams help other animals, too. Fish, frogs, and ducks live in the ponds that beavers make. That is why some scientists call beavers \"ecosystem engineers.\"",
+    "prompt": "Scientists call beavers \"ecosystem engineers\" because beavers",
+    "correct_option": "A",
+    "options": [
+      {
+        "name": "A",
+        "text": "change the land in ways that help many animals",
+        "is_correct": true,
+        "rationale": "This option is correct because beaver dams create ponds where fish, frogs, and ducks live."
+      },
+      {
+        "name": "B",
+        "text": "study other animals in the pond",
+        "is_correct": false,
+        "rationale": "This option is incorrect because the passage does not say beavers study animals."
+      },
+      {
+        "name": "C",
+        "text": "use tools made by people",
+        "is_correct": false,
+        "rationale": "This option is incorrect because beavers use their teeth and natural materials."
+      },
+      {
+        "name": "D",
+        "text": "build homes only for themselves",
+        "is_correct": false,
+        "rationale": "This option is incorrect because the passage says beaver dams help other animals too."
+      }
+    ],
+    "interpretations": {
+      "qwen": {
+        "skills": "Correctly answering the item requires the ability to infer meaning from text and identify the cause-and-effect relationship between beaver actions and their impact on the environment.",
+        "options": {
+          "A": "This option is correct because it accurately reflects the passage's explanation that beavers alter their environment in ways that benefit multiple species, aligning with the term 'ecosystem engineers'.",
+          "B": "This option is incorrect because the passage does not mention beavers studying other animals; this detail is not supported by the text.",
+          "C": "This option is incorrect because beavers use natural materials like branches and mud, not tools made by people, as stated in the passage.",
+          "D": "This option is incorrect because the passage states beavers build lodges for themselves and also create ponds that benefit other animals, not just themselves."
+        }
+      },
+      "gemma": {
+        "skills": "Correctly answering the item requires the ability to identify the central idea of a passage and draw inferences about the relationship between beavers and their environment, demonstrating comprehension and analytical skills.",
+        "options": {
+          "A": "This option is correct because it accurately reflects the passage's claim that beavers significantly alter their environment to benefit a wide range of species, showcasing inferential reasoning.",
+          "B": "This option is incorrect because the passage focuses on the impact of beaver dams on the ecosystem, not on observing other animals within the ponds.",
+          "C": "This option is incorrect because the passage describes beaver construction methods, not the use of human-made tools by the animals.",
+          "D": "This option is incorrect because the passage highlights that beaver dams provide habitat for numerous animals, extending beyond just the beavers themselves."
+        }
+      }
+    }
+  },
+  "109": {
+    "item_id": "109",
+    "subject": "ELA",
+    "grade": 3,
+    "item_type": "MC",
+    "claim": 2,
+    "claim2_category": "Edit/Revise",
+    "target": 9,
+    "dok": 1,
+    "evidence_statement": "The student will edit sentences for correct capitalization.",
+    "stim_id": null,
+    "stim": null,
+    "prompt": "Which sentence uses capital letters correctly?",
+    "correct_option": "C",
+    "options": [
+      {
+        "name": "A",
+        "text": "We visited the zoo on monday.",
+        "is_correct": false,
+        "rationale": "This option is incorrect because the name of a day, Monday, needs a capital letter."
+      },
+      {
+        "name": "B",
+        "text": "We visited the Zoo on Monday.",
+        "is_correct": false,
+        "rationale": "This option is incorrect because zoo is a common noun and should not be capitalized."
+      },
+      {
+        "name": "C",
+        "text": "We visited the zoo on Monday.",
+        "is_correct": true,
+        "rationale": "This option is correct because it capitalizes the first word and the day of the week only."
+      },
+      {
+        "name": "D",
+        "text": "we visited the zoo on Monday.",
+        "is_correct": false,
+        "rationale": "This option is incorrect because the first word of a sentence needs a capital letter."
+      }
+    ],
+    "interpretations": {
+      "qwen": {
+        "skills": "Correctly answering the item requires the ability to apply capitalization rules for proper nouns and the first word of a sentence.",
+        "options": {
+          "A": "This option is incorrect because 'monday' is not capitalized; days of the week should begin with a capital letter.",
+          "B": "This option is incorrect because 'Zoo' is capitalized incorrectly; only the first letter of a proper noun should be capitalized, not the entire word.",
+          "C": "This option is correct because it capitalizes only the first word and the day of the week properly, following standard capitalization rules.",
+          "D": "This option is incorrect because 'we' is not capitalized at the beginning of the sentence."
+        }
+      },
+      "gemma": {
+        "skills": "Correctly answering the item requires the ability to apply knowledge of capitalization rules within standard English grammar.",
+        "options": {
+          "A": "This option is incorrect because it fails to capitalize 'Monday,' demonstrating a lack of understanding of proper noun capitalization.",
+          "B": "This option is incorrect because it uses 'Zoo' in lowercase, failing to capitalize the proper noun 'Zoo' as required.",
+          "C": "This option is correct because it correctly capitalizes 'Monday' and 'Zoo,' adhering to standard English capitalization conventions.",
+          "D": "This option is incorrect because it omits capitalization for both 'We' and 'Monday,' violating fundamental rules of sentence structure and grammar."
+        }
+      }
+    }
+  },
+  "110": {
+    "item_id": "110",
+    "subject": "ELA",
+    "grade": 3,
+    "item_type": "MC",
+    "claim": 2,
+    "claim2_category": "Edit/Revise",
+    "target": 8,
+    "dok": 2,
+    "evidence_statement": "The student will choose a transition word that shows the relationship between ideas.",
+    "stim_id": null,
+    "stim": null,
+    "prompt": "A student wrote: \"Sam wanted to plant a garden. ____, he bought seeds at the store.\" Which word best completes the sentence?",
+    "correct_option": "C",
+    "options": [
+      {
+        "name": "A",
+        "text": "However",
+        "is_correct": false,
+        "rationale": "This option is incorrect because however signals a contrast, and buying seeds follows from wanting a garden."
+      },
+      {
+        "name": "B",
+        "text": "Instead",
+        "is_correct": false,
+        "rationale": "This option is incorrect because instead suggests Sam did something other than what he wanted."
+      },
+      {
+        "name": "C",
+        "text": "So",
+        "is_correct": true,
+        "rationale": "This option is correct because so shows that buying seeds is a result of wanting to plant a garden."
+      },
+      {
+        "name": "D",
+        "text": "Because",
+        "is_correct": false,
+        "rationale": "This option is incorrect because because would make the second sentence incomplete."
+      }
+    ],
+    "interpretations": {
+      "qwen": {
+        "skills": "Correctly answering the item requires the ability to identify logical sequence and cause-and-effect relationships in simple narrative sentences.",
+        "options": {
+          "A": "However indicates a contrast, which does not fit the logical flow of a sequence where planting follows buying seeds.",
+          "B": "Instead suggests a substitution, which contradicts the idea of Sam buying seeds after wanting to plant.",
+          "C": "So shows a cause-and-effect relationship, logically connecting the desire to plant with the action of buying seeds.",
+          "D": "Because implies a reason for wanting to plant, which does not connect to the action of buying seeds in the sequence."
+        }
+      },
+      "gemma": {
+        "skills": "Correctly answering the item requires understanding and applying transitional words to establish a logical relationship between clauses within a sentence.",
+        "options": {
+          "A": "'However' introduces a contrast, which doesn't fit the sequential flow of Sam planting a garden and then buying seeds.",
+          "B": "'Instead' implies a replacement, suggesting Sam did something else before buying seeds, disrupting the narrative's sequence.",
+          "C": "'So' correctly indicates a cause-and-effect relationship – buying seeds is the reason Sam wanted to plant a garden.",
+          "D": "'Because' signals a reason, but it implies a prior event (Sam *needed* a garden), which isn't stated in the sentence."
+        }
+      }
+    }
+  },
+  "111": {
+    "item_id": "111",
+    "subject": "ELA",
+    "grade": 3,
+    "item_type": "MC",
+    "claim": 2,
+    "claim2_category": "Organization",
+    "target": 1,
+    "dok": 2,
+    "evidence_statement": "The student will choose a concluding sentence that supports the main idea of a paragraph.",
+    "stim_id": null,
+    "stim": null,
+    "prompt": "A student wrote this paragraph: \"Dogs make great pets. They are loyal and love to play. Dogs can also help keep their owners safe.\" Which sentence would be the best ending for the paragraph?",
+    "correct_option": "A",
+    "options": [
+      {
+        "name": "A",
+        "text": "For all of these reasons, a dog can be a wonderful pet.",
+        "is_correct": true,
+        "rationale": "This option is correct because it sums up the reasons and connects back to the main idea."
+      },
+      {
+        "name": "B",
+        "text": "Cats like to sleep in the sun.",
+        "is_correct": false,
+        "rationale": "This option is incorrect because it changes the topic to cats."
+      },
+      {
+        "name": "C",
+        "text": "My dog's name is Max.",
+        "is_correct": false,
+        "rationale": "This option is incorrect because it adds a new detail instead of concluding."
+      },
+      {
+        "name": "D",
+        "text": "Some dogs are brown.",
+        "is_correct": false,
+        "rationale": "This option is incorrect because it is a detail that does not relate to why dogs are good pets."
+      }
+    ],
+    "interpretations": {
+      "qwen": {
+        "skills": "Correctly answering the item requires the ability to identify a concluding sentence that logically and coherently summarizes the main ideas of a paragraph.",
+        "options": {
+          "A": "This option is correct because it summarizes the paragraph's key points and provides a logical, thematic conclusion that reinforces the central idea.",
+          "B": "This option is incorrect because it introduces a new topic unrelated to the paragraph's focus on dogs as pets.",
+          "C": "This option is incorrect because it introduces personal detail that does not connect to or conclude the paragraph's main ideas.",
+          "D": "This option is incorrect because it provides irrelevant, specific detail that does not extend or conclude the paragraph's central argument."
+        }
+      },
+      "gemma": {
+        "skills": "Correctly answering the item requires the ability to identify a logical concluding sentence that synthesizes the paragraph's main ideas and demonstrates an understanding of cohesion.",
+        "options": {
+          "A": "This option is correct because it provides a concise summary statement that effectively connects the supporting details about dogs' loyalty, playfulness, and protective nature.",
+          "B": "This option is incorrect because it introduces an unrelated topic about cats and does not contribute to the paragraph's argument about dogs.",
+          "C": "This option is incorrect because it provides a personal anecdote and shifts the focus away from the paragraph's general claims about dogs.",
+          "D": "This option is incorrect because it offers a superficial observation about dogs' color and lacks any connection to the paragraph's central theme."
+        }
+      }
+    }
+  },
+  "112": {
+    "item_id": "112",
+    "subject": "ELA",
+    "grade": 3,
+    "item_type": "MC",
+    "claim": 4,
+    "claim2_category": null,
+    "target": 3,
+    "dok": 2,
+    "evidence_statement": "The student will select the most relevant source for a research topic.",
+    "stim_id": null,
+    "stim": null,
+    "prompt": "A student is writing a report about how frogs grow. Which source would be most helpful?",
+    "correct_option": "A",
+    "options": [
+      {
+        "name": "A",
+        "text": "a book called Life Cycle of a Frog",
+        "is_correct": true,
+        "rationale": "This option is correct because it is an informational source about how frogs grow."
+      },
+      {
+        "name": "B",
+        "text": "a poem about a pond at night",
+        "is_correct": false,
+        "rationale": "This option is incorrect because a poem is not likely to give facts about frog growth."
+      },
+      {
+        "name": "C",
+        "text": "a website that sells pet supplies",
+        "is_correct": false,
+        "rationale": "This option is incorrect because a store website is not about how frogs grow."
+      },
+      {
+        "name": "D",
+        "text": "a story about a talking frog prince",
+        "is_correct": false,
+        "rationale": "This option is incorrect because a fairy tale is fiction, not a source of facts."
+      }
+    ],
+    "interpretations": {
+      "qwen": {
+        "skills": "Correctly answering the item requires the ability to evaluate sources based on their relevance and accuracy to a specific topic, such as biological growth processes.",
+        "options": {
+          "A": "This option is correct because it provides factual, science-based information about a frog's life cycle, directly relevant to the topic of growth.",
+          "B": "This option is incorrect because a poem about a pond at night focuses on atmosphere and imagery, not biological growth processes.",
+          "C": "This option is incorrect because a pet supply website offers commercial information, not reliable scientific details about frog development.",
+          "D": "This option is incorrect because a fictional story about a talking frog prince lacks factual content about real frog growth."
+        }
+      },
+      "gemma": {
+        "skills": "Correctly answering the item requires the ability to identify and evaluate sources based on their relevance to a specific research topic.",
+        "options": {
+          "A": "This option is correct because it directly addresses the topic of frog development, providing factual information suitable for a report.",
+          "B": "This option is incorrect because it focuses on a descriptive, imaginative piece and lacks specific information about frog growth.",
+          "C": "This option is incorrect because it's a commercial website unrelated to scientific information about animal life cycles.",
+          "D": "This option is incorrect because it's a fictional narrative, offering entertainment rather than factual details for a report."
+        }
+      }
+    }
+  },
+  "113": {
+    "item_id": "113",
+    "subject": "ELA",
+    "grade": 3,
+    "item_type": "MC",
+    "claim": 4,
+    "claim2_category": null,
+    "target": 3,
+    "dok": 2,
+    "evidence_statement": "The student will select evidence that supports a stated idea.",
+    "stim_id": null,
+    "stim": null,
+    "prompt": "Which detail would best support the idea that recycling helps the Earth?",
+    "correct_option": "B",
+    "options": [
+      {
+        "name": "A",
+        "text": "Recycling bins come in many colors.",
+        "is_correct": false,
+        "rationale": "This option is incorrect because the color of bins does not show how recycling helps the Earth."
+      },
+      {
+        "name": "B",
+        "text": "Recycling paper saves trees from being cut down.",
+        "is_correct": true,
+        "rationale": "This option is correct because it gives a reason recycling helps the Earth."
+      },
+      {
+        "name": "C",
+        "text": "Some people forget to recycle.",
+        "is_correct": false,
+        "rationale": "This option is incorrect because it does not explain a benefit of recycling."
+      },
+      {
+        "name": "D",
+        "text": "The recycling truck comes on Tuesday.",
+        "is_correct": false,
+        "rationale": "This option is incorrect because the pickup day does not support the idea."
+      }
+    ],
+    "interpretations": {
+      "qwen": {
+        "skills": "Correctly answering the item requires the ability to identify a factual detail that supports an environmental benefit of recycling.",
+        "options": {
+          "A": "This option is incorrect because it describes a feature of recycling bins, not a benefit to the Earth.",
+          "B": "This option is correct because it directly links recycling to environmental protection by preserving trees.",
+          "C": "This option is incorrect because it mentions a human error, not a positive impact on the Earth.",
+          "D": "This option is incorrect because it describes a schedule, not a benefit to the environment."
+        }
+      },
+      "gemma": {
+        "skills": "Correctly answering the item requires the ability to identify supporting details within a text and connect them to a central idea about environmental responsibility.",
+        "options": {
+          "A": "This option is incorrect because it focuses on a superficial aspect of recycling (bin colors) and does not relate to its environmental benefit.",
+          "B": "This option is correct because it directly links recycling paper to a positive environmental outcome – preserving trees and their role in the ecosystem.",
+          "C": "This option is incorrect because it describes a common challenge with recycling, but does not provide information about its positive impact on the Earth.",
+          "D": "This option is incorrect because it details a logistical aspect of recycling collection and offers no evidence of its environmental value."
+        }
+      }
+    }
+  }
+}

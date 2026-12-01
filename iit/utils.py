@@ -91,7 +91,8 @@ def text_hash(*texts):
 def previous_rows(out_path, key_cols, wanted, dtype=None):
     """
     Rows from an earlier run in out_path whose key (key_cols) is in wanted,
-    keeping the first of any duplicates. A key should include a text_hash of
+    keeping the first of any duplicates. A judgment saved as one row per
+    presentation order keeps all of its rows. A key should include a text_hash of
     the texts judged, so that rows made on texts that have since changed are
     not reused.
     """
@@ -101,7 +102,7 @@ def previous_rows(out_path, key_cols, wanted, dtype=None):
     dtype = {"texts": str, **(dtype or {})}
     for r in pd.read_csv(out_path, dtype=dtype).to_dict("records"):
         k = tuple(r[c] for c in key_cols)
-        if k in wanted and k not in seen:
+        if k in wanted and (k, str(r.get("order_used"))) not in seen:   # both orders, if saved separately
             rows.append(r)
-            seen.add(k)
+            seen.add((k, str(r.get("order_used"))))
     return rows

@@ -1,0 +1,827 @@
+{
+  "13c9e6f9f4ea263b60c2820d0b69e2f560542817": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a highly consistent and sophisticated understanding of narrative and informational text analysis at the Grade 3 level, consistently identifying main ideas, inferring character emotions and word meanings, and accurately interpreting cause-and-effect relationships across both literary and science texts. Their primary strength lies in their ability to infer central themes, extract factual details, and apply grammatical conventions such as capitalization with precision and accuracy. The student shows particular proficiency in analyzing character actions, setting, and key events to determine central themes and in recognizing logical sequences and cause-and-effect relationships in both narrative and natural science contexts. While they correctly identify emotional shifts and contextual meanings, one instance of emotional inference is incorrect, indicating a minor inconsistency in emotional interpretation. There is one instance where a cause-and-effect inference is incorrectly selected, suggesting a slight weakness in distinguishing between direct and indirect impacts in environmental texts. Overall, the student’s performance is strong, reliable, and aligned with advanced Grade 3 standards in reading comprehension and textual analysis."
+  },
+  "c3a18516f46381588e3b2a1d4aca06f4b91d59bf": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "113",
+      "112",
+      "111",
+      "110",
+      "109",
+      "108",
+      "107",
+      "106",
+      "105",
+      "104",
+      "103",
+      "102",
+      "101"
+    ],
+    "text": "The student demonstrates a strong, consistent command of foundational English Language Arts and Literacy skills at the Grade 3 level, exhibiting precise understanding of factual details, cause-and-effect relationships, text structure, and inference in both narrative and expository contexts. Their main strengths include accurate identification of factual details supporting environmental benefits, clear recognition of cause-and-effect sequences in both narrative and scientific texts, effective inference of character emotions and word meanings in context, and solid application of capitalization rules and concluding sentence identification. The student shows particular confidence in interpreting scientific cause-and-effect relationships, such as those involving beavers and water flow, and in synthesizing central themes from texts. However, they struggle with accurately inferring character emotions, as evidenced by an incorrect selection indicating excitement when the passage shows hesitation, and they occasionally misinterpret text details, such as failing to recognize that beavers benefit other animals beyond themselves. While their performance is generally accurate and well-reasoned, one instance of conflicting evidence suggests uncertainty in emotional inference, indicating a need for further development in nuanced character analysis."
+  },
+  "4e261bd8de1c8ae0584dd91cd76d67c3a75c35ed": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a strong and consistent ability to analyze narrative texts, infer character emotions and word meanings in context, and identify cause-and-effect relationships in both literary and natural science passages, showing precise comprehension of central themes, supporting details, and logical sequences. Key strengths include accurately inferring character emotions (e.g., Maya’s uncertainty), interpreting contextual vocabulary (e.g., \"fell over and over\"), recognizing cause-and-effect in both stories and science texts (e.g., beaver dam effects, water flow), and identifying factual, relevant scientific information (e.g., frog life cycle, underwater door function). The student struggles with identifying main ideas and central themes when options are presented as details rather than overarching messages, and makes errors in capitalization rules and selecting concluding sentences that logically summarize a paragraph. Additionally, the student incorrectly selects options that include unsupported details (e.g., beavers studying animals) or irrelevant specifics (e.g., recycling bin features), indicating difficulty in distinguishing between factual details and broader inferences."
+  },
+  "1546b8766458aa6d5f42b4fed76a9657e33d6b96": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "113",
+      "112",
+      "111",
+      "110",
+      "109",
+      "108",
+      "107",
+      "106",
+      "105",
+      "104",
+      "103",
+      "102",
+      "101"
+    ],
+    "text": "The student demonstrates a strong, consistent ability to interpret cause-and-effect relationships in both narrative and scientific contexts, accurately identify factual details supporting environmental benefits, and infer meaning from text, particularly in relation to character emotions, word meaning, and natural processes—showcasing solid comprehension, inference, and logical reasoning skills. Key strengths include accurately identifying cause-and-effect sequences in stories (e.g., planting leading to buying seeds), correctly inferring character emotions (e.g., Maya’s uncertainty), and drawing valid conclusions from explicit text details (e.g., beaver dams slowing water, kites flying longer due to strength). The student struggles with identifying central themes and main ideas, often selecting details over overarching messages, and makes errors in capitalization and source evaluation, such as failing to capitalize \"we\" or misidentifying irrelevant details as conclusions. While the student consistently applies inference and comprehension skills in science and narrative contexts, they occasionally misattribute information not supported by the text, such as assuming beavers study other animals, indicating a need for greater attention to textual evidence."
+  },
+  "aa32f777008e569f010c64cca78b62f243dbee4f": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a strong, consistent command of narrative comprehension, inference, and cause-and-effect reasoning in both literary and natural science contexts, with particularly accurate identification of character emotions, central themes, and textual details related to kites, beavers, and environmental systems. Key strengths include the ability to infer character emotions (e.g., Maya’s uncertainty), interpret word meanings in context (e.g., \"fell over and over\"), identify cause-and-effect relationships in both narrative and science texts, and apply capitalization rules correctly. The student also effectively synthesizes central ideas and identifies logical sequences and concluding sentences that cohere with paragraph themes. However, they occasionally select incorrect options when distinguishing between central themes and general facts, and show a misunderstanding of cause-and-effect in narrative sequences (e.g., planting before buying seeds), indicating some difficulty with logical flow. There is limited evidence of struggle with source evaluation, where the student correctly identified a fictional story as lacking factual accuracy, suggesting a solid grasp of relevance and factual content."
+  },
+  "6d39a5d0370a6b932ab3e1c932b3aa28615e1fd3": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "113",
+      "112",
+      "111",
+      "110",
+      "109",
+      "108",
+      "107",
+      "106",
+      "105",
+      "104",
+      "103",
+      "102",
+      "101"
+    ],
+    "text": "The student demonstrates a strong, consistent command of foundational English Language Arts and Literacy skills at the Grade 3 level, particularly in identifying factual details, recognizing cause-and-effect relationships in both narrative and scientific contexts, and applying grammatical conventions with accuracy. Their main strengths include accurately inferring cause-and-effect relationships in natural science and narrative texts, correctly identifying concluding sentences that summarize main ideas, and applying capitalization rules with precision. The student also shows solid ability in interpreting textual details to infer character emotions and word meanings in context. However, they struggle with evaluating the relevance and accuracy of sources, particularly when distinguishing between factual and fictional content, and occasionally misidentify central themes or main ideas when they are not explicitly stated or require synthesis of multiple details. There is some inconsistency in their ability to recognize logical sequence in narratives, as evidenced by a response that incorrectly identifies a contrast instead of a sequence."
+  },
+  "2fbb06f8df5362eca7ad69427d80ac9ce4427af4": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a highly accurate and nuanced understanding of narrative structure, thematic inference, and cause-and-effect relationships in both literary and scientific texts, consistently applying precise comprehension and analytical skills with strong evidence-based reasoning across multiple text types. Their main strengths lie in identifying main ideas and central themes through character actions and setting, inferring character emotions and word meanings in context, and recognizing logical cause-and-effect relationships in both narrative and natural science passages. The student shows particular confidence in interpreting textual details to support central messages, such as the value of simplicity in a story or the environmental benefits of beaver activity and recycling. However, they occasionally misidentify emotional tone—such as labeling Maya’s reaction as excited when it is actually hesitant—and make an error in a cause-and-effect inference about beavers benefiting only themselves, indicating a need for greater precision in distinguishing between direct and indirect impacts. While their capitalization and sentence sequencing skills are accurate, the inconsistency in one cause-effect inference suggests room for refinement in interpreting subtle textual nuances."
+  },
+  "47a61b96e3e3c55d379b775adfad6cb44f22d14b": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a strong, consistent mastery of narrative comprehension, thematic analysis, and inferential reasoning at a Grade 3 level, accurately identifying main ideas, character emotions, contextual word meanings, and cause-and-effect relationships across multiple text types with precision and logical coherence. Key strengths include the ability to infer character emotions and emotional shifts, interpret central themes through character actions and setting, understand cause-and-effect relationships in both narrative and expository texts, and apply grammatical conventions such as capitalization with accuracy. The student shows particular proficiency in identifying textual details that support central ideas and in recognizing environmental and biological facts relevant to scientific content. While the student correctly identifies the cause-and-effect between beaver actions and environmental benefits, one response incorrectly attributes the benefit solely to beavers, indicating a minor lapse in nuanced interpretation. There is no evidence of confusion in identifying factual details or logical sequences, but one inference about character emotion is incorrect, suggesting occasional misreading of subtle textual cues."
+  },
+  "cd6923d618bb8f91c408f91c8037e7f8a7268266": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "103",
+      "104",
+      "105",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a highly accurate and nuanced understanding of narrative structure, thematic analysis, and textual inference in Grade 3 English Language Arts and Literacy, consistently identifying main ideas, central themes, cause-and-effect relationships, and contextual word meanings with precision and logical coherence. Their primary strengths lie in interpreting central themes through character actions and setting, inferring word meanings in context, recognizing cause-and-effect relationships in both narrative and expository texts, and applying grammatical conventions such as capitalization with accuracy. The student shows particular confidence in synthesizing textual details to support thematic conclusions and in identifying factual, relevant information from scientific and environmental passages. However, one instance of incorrect reasoning—where a cause-and-effect relationship was misattributed—indicates a potential gap in accurately distinguishing between self-serving and mutually beneficial environmental impacts. Overall, the student’s performance is consistently strong, with only one misstep in interpreting a nuanced environmental cause-and-effect, suggesting a high level of comprehension with minor room for refinement in distinguishing between direct and indirect impacts."
+  },
+  "258fb1909591bb0b22166ecc3ba5984e9d90aa10": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "103",
+      "104",
+      "105",
+      "108",
+      "109",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a highly accurate and nuanced understanding of narrative structure, thematic inference, and textual evidence analysis, consistently identifying main ideas, central themes, and cause-and-effect relationships with precision and clarity across multiple text types. Their strengths lie in accurately inferring word meanings in context, recognizing central themes through character actions and setting, and synthesizing supporting details to draw logical conclusions, as evidenced by correct responses on theme, cause-and-effect, and vocabulary items. The student also exhibits strong command of capitalization rules and the ability to identify coherent concluding sentences that summarize paragraph content. However, one item reveals a misinterpretation of cause-and-effect in a text about beavers, suggesting a potential difficulty in distinguishing between self-serving and mutually beneficial environmental impacts. While the student correctly identifies factual environmental benefits of recycling, the error in the beaver passage indicates inconsistent application of inferential reasoning when evaluating broader ecological consequences."
+  },
+  "39fb6deb6ba3f26a870b12c3dbd623a637b269f6": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a highly consistent and sophisticated understanding of narrative structure, thematic inference, and cause-and-effect relationships in both literary and scientific texts, exhibiting strong comprehension of character emotions, word meaning in context, and central ideas across multiple text types. Their primary strengths lie in identifying main ideas and themes through detailed analysis of character actions, setting, and key events; inferring character emotions and word meanings from context; and accurately interpreting cause-and-effect relationships in both narrative and natural science passages. The student consistently applies capitalization rules correctly and demonstrates logical sequencing in simple narratives, showing solid command of foundational writing conventions. There is no evidence of struggle in any of the assessed skills, as all correct responses align with clear, consistent application of grade-level standards. While the student correctly identifies excitement as absent in Maya’s reaction, this reflects accurate inference rather than a gap in comprehension, indicating a nuanced grasp of subtle emotional cues."
+  },
+  "cd0005ef82492f7544375747a1f45d1e09df778a": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "105",
+      "106",
+      "107",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a strong, consistent mastery of foundational English Language Arts and Literacy skills at the Grade 3 level, exhibiting exceptional precision in identifying main ideas, inferring character emotions and word meanings, and applying grammatical conventions with accurate attention to detail. Their primary strengths lie in analyzing narrative structure, recognizing central themes through character actions and setting, inferring cause-and-effect relationships in both literary and scientific contexts, and accurately interpreting factual details and vocabulary in context. The student consistently applies capitalization rules correctly and identifies logical sequences and concluding sentences that coherently summarize key ideas. While their ability to infer emotional states—such as excitement—is occasionally misapplied, as the text indicates Maya’s reaction is hesitant rather than enthusiastic, this appears to be a minor inconsistency rather than a pattern of misunderstanding. No significant weaknesses are evident across the full range of assessed skills, and the student’s performance reflects a high degree of comprehension, accuracy, and analytical depth."
+  },
+  "616b09acd92581ed5aaae9c8a1c7b09eddf276f4": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "105",
+      "106",
+      "107",
+      "109",
+      "110",
+      "111",
+      "112"
+    ],
+    "text": "The student demonstrates a strong, consistent mastery of narrative comprehension, thematic analysis, and inferential reasoning in Grade 3 English Language Arts and Literacy, accurately identifying main ideas, character emotions, contextual word meanings, and cause-and-effect relationships across both narrative and natural science texts. Key strengths include the ability to infer character emotions with precision, interpret central themes through character actions and setting, understand contextual vocabulary, and recognize logical sequences and cause-and-effect relationships in both fiction and science passages. The student also applies capitalization rules correctly and evaluates scientific sources for relevance and accuracy, showing solid command of both literary and informational text features. There is no evidence of struggle in any of the assessed skills, as all correct responses align consistently with the required standards and demonstrate clear, accurate application of grade-level comprehension and language conventions. While the student correctly identifies the absence of excitement in Maya’s reaction, this reflects a nuanced understanding of subtle emotional shifts rather than a weakness."
+  },
+  "8273d7e6b41514d269b92e84b5dc19f8ad3f5321": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "105",
+      "106",
+      "107",
+      "109",
+      "110",
+      "111"
+    ],
+    "text": "The student demonstrates a strong, consistent mastery of narrative comprehension, thematic analysis, and inferential reasoning in Grade 3 English Language Arts and Literacy, accurately identifying main ideas, character emotions, contextual word meanings, and cause-and-effect relationships across both narrative and natural science texts. Key strengths include the ability to infer character emotions with precision, interpret central themes through character actions and setting, and apply contextual vocabulary and capitalization rules with accuracy. The student consistently demonstrates logical sequencing and cause-and-effect understanding in both narrative and scientific contexts, and effectively synthesizes paragraph content into coherent conclusions. There is no evidence of struggle in any of the assessed skills, as all correct responses align with clear, consistent application of grade-level standards. However, one incorrect inference about character emotion—specifically, misidentifying Maya’s reaction as excited when it is actually hesitant—suggests a minor lapse in emotional nuance detection, though this does not undermine overall proficiency."
+  },
+  "791361ff6cee04f228aa716a06ca438ead28eead": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112"
+    ],
+    "text": "The student demonstrates a highly consistent and sophisticated understanding of narrative and informational text analysis at the Grade 3 level, exhibiting strong abilities in identifying main ideas, inferring character emotions and word meanings, recognizing cause-and-effect relationships, and applying grammatical conventions with accuracy. Key strengths include precise inference of character emotions, accurate contextual word meaning, clear identification of central themes, and solid comprehension of cause-and-effect dynamics in both narrative and natural science texts. The student consistently applies capitalization rules correctly and identifies logical sequences and concluding sentences that cohere with paragraph themes. While the student correctly identifies the central theme of beavers' environmental impact, they make an error in a cause-and-effect inference that misrepresents the shared benefits of beaver activity, suggesting a minor lapse in synthesizing broader ecological impacts. There is no evidence of confusion in identifying excitement or emotional tone, and all correct responses align with textual details, indicating reliable comprehension across multiple text types."
+  },
+  "07e6efc833814a3d0a4270532f2dff98e433b5de": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "112"
+    ],
+    "text": "The student demonstrates a strong, consistent mastery of narrative comprehension, thematic analysis, and cause-and-effect reasoning in both literary and natural science texts, with precise ability to infer character emotions, identify central themes, and interpret contextual vocabulary, showing exceptional attention to textual detail and logical relationships. Key strengths include accurately identifying main ideas and themes through character actions and setting, inferring character emotions with nuance, understanding cause-and-effect in both narrative and scientific contexts, and applying capitalization rules correctly. The student occasionally misidentifies emotional tone—such as labeling Maya’s reaction as excited when it is actually hesitant—indicating a slight inconsistency in emotional inference, and one response incorrectly identifies a benefit of beaver activity as being solely for themselves, suggesting a minor gap in understanding shared environmental impact. Despite this, the student consistently selects correct answers that align with explicit textual evidence and logical reasoning, demonstrating a high level of accuracy and textual analysis. Overall, the student’s performance reflects a solid foundation in reading comprehension, with only minor lapses in emotional nuance and ecological interpretation."
+  },
+  "3e3008ec92d555dafa8bde1a39a6622510c9f738": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "107",
+      "108",
+      "109",
+      "110",
+      "112"
+    ],
+    "text": "The student demonstrates a strong, consistent mastery of narrative comprehension, thematic analysis, and cause-and-effect reasoning in both literary and science texts, with precise ability to infer character emotions, interpret word meanings in context, and identify central themes through detailed textual evidence. Key strengths include accurate identification of main ideas and themes, effective inference of character emotions and word meanings, and clear understanding of cause-and-effect relationships in both narrative and natural science contexts. The student consistently applies capitalization rules correctly and demonstrates logical sequencing in simple cause-and-effect narratives. However, one instance of emotional inference shows an incorrect interpretation—specifically, misidentifying Maya’s reaction as excited when the text indicates hesitation—suggesting occasional lapses in emotional nuance. Additionally, one response incorrectly identifies a beaver’s environmental impact as benefiting only themselves, contradicting the text’s explicit mention of benefits to other animals, indicating a need for greater attention to detail in interpreting shared environmental consequences."
+  },
+  "9ca0bc371a20368ccebad3ac269d6dcdeb6257e2": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "107",
+      "108",
+      "110",
+      "112"
+    ],
+    "text": "The student demonstrates a strong, consistent command of narrative comprehension and inferential reasoning at a Grade 3 level, accurately identifying main ideas, central themes, character emotions, and cause-and-effect relationships across both literary and science texts with precision and logical coherence. Their primary strength lies in the ability to infer meaning in context, interpret character emotions and motivations, and recognize cause-and-effect dynamics in both narrative and natural science passages, as evidenced by correct responses on multiple items involving emotional shifts, word meaning, and environmental impact. The student consistently applies textual evidence to support inferences, particularly in identifying how character actions, setting, and key events contribute to central themes. However, they exhibit a notable error in one item where they incorrectly identify a character’s emotional state as excitement when the text clearly indicates hesitation, suggesting a lapse in emotional nuance detection. Additionally, they struggle with distinguishing between self-serving and mutually beneficial outcomes in environmental texts, as their incorrect response implies a failure to fully grasp the broader ecological impact of beaver activities beyond personal benefit. Despite this, their overall performance reflects a solid foundation in reading comprehension, with accurate application of vocabulary, sequence, and theme analysis across diverse text types."
+  },
+  "60219d3060f2441565409680c31c1fddba6d18a8": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a strong and consistent ability to analyze narrative texts, infer character emotions and word meanings in context, and identify cause-and-effect relationships in both literary and scientific contexts, showing precise comprehension of central themes, supporting details, and logical sequences; however, they exhibit persistent errors in capitalization rules and frequently select details that misrepresent the main idea or central theme. The student's main strengths lie in their ability to infer character emotions (e.g., Maya’s uncertainty), interpret figurative language and context clues (e.g., \"fell over and over\"), and recognize cause-and-effect relationships in both stories and natural science passages. They struggle with identifying proper capitalization, particularly at the beginning of sentences, and often misidentify central ideas by selecting specific details instead of overarching themes. While they correctly infer scientific facts related to growth and environmental impact, they inconsistently apply textual evidence to support conclusions, sometimes choosing unsupported or irrelevant details. Their performance shows a clear understanding of narrative structure and logical reasoning, but is undermined by frequent errors in foundational grammar and misinterpretation of central ideas. The student’s accuracy in science-based inferences is reliable, but their reading comprehension is occasionally compromised by selecting surface-level details over deeper thematic or causal analysis."
+  },
+  "77fe9a0047565606f088b62a908a1dc73361cb76": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "108",
+      "109",
+      "110",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a strong and consistent ability to analyze narrative texts, infer character emotions and word meanings in context, and identify cause-and-effect relationships in both literary and scientific contexts, showing precise comprehension of central themes, character motivations, and textual details; however, they exhibit persistent errors in capitalization rules and occasionally misidentify factual details, particularly when distinguishing between supporting details and overarching themes or when evaluating source relevance. The student's primary strength lies in their ability to infer character emotions, interpret word meanings in context, and recognize cause-and-effect relationships in both stories and natural science passages, with multiple correct responses demonstrating accurate textual analysis and logical reasoning. They struggle with capitalization conventions, such as failing to capitalize the first word of a sentence when it begins with \"we,\" and with identifying the central theme of a narrative, often selecting details instead of synthesizing the main idea. Additionally, the student occasionally selects incorrect answers when evaluating source relevance or identifying environmental benefits, indicating a gap in distinguishing between features and functional outcomes. While their understanding of narrative structure and scientific cause-and-effect is solid, their performance on factual detail identification shows inconsistency, particularly when the correct answer requires recognizing a benefit rather than a feature. The student's overall performance is accurate and reliable in inferential and analytical tasks but requires targeted instruction in foundational grammar and the distinction between detail and theme."
+  },
+  "05b51c0405ec318dda75a935f23c24f013d224b1": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "104",
+      "105",
+      "106",
+      "108",
+      "109",
+      "110",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a strong and consistent ability to analyze narrative texts, infer character emotions, identify cause-and-effect relationships, and interpret central themes, with particular precision in recognizing subtle emotional shifts, textual details supporting cause-and-effect logic, and the distinction between main ideas and supporting details. Key strengths include accurately inferring character emotions (e.g., Maya’s uncertainty), identifying cause-and-effect relationships in both narrative and science contexts, and correctly evaluating factual, relevant information in scientific texts. The student struggles with identifying main ideas versus details, misapplying capitalization rules, and selecting unsupported inferences—such as assuming beavers study other animals or that a kite must win every contest—indicating gaps in textual evidence analysis and attention to detail. While the student shows solid comprehension of narrative structure and scientific cause-and-effect, errors in capitalization and misinterpretations of text-based details suggest inconsistent application of foundational grammar and inference skills. Overall, the student’s performance reflects a high level of textual analysis but with notable weaknesses in attention to grammatical conventions and reliance on unsupported assumptions."
+  },
+  "690bcdd4eecde1fc8f9d72f5fbdf402bea0b1112": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "104",
+      "105",
+      "106",
+      "108",
+      "109",
+      "110",
+      "113"
+    ],
+    "text": "The student demonstrates a strong and consistent ability to analyze narrative texts, infer character emotions, identify cause-and-effect relationships, and interpret central themes, with particular precision in recognizing subtle emotional shifts and textual details that support logical inferences; however, they exhibit persistent errors in foundational grammar rules such as capitalization and in applying factual details to support environmental claims. The student's main strengths lie in their capacity to infer character emotions from textual cues—such as Maya’s whispered doubt—and to accurately identify cause-and-effect relationships in both narrative and natural science contexts, including understanding how physical traits (like kite strength) lead to outcomes (like long flight time) and how structural features (like an underwater door) prevent animal entry. They struggle with identifying main ideas and central themes, often confusing specific details with overarching messages, and make consistent errors in capitalization, such as failing to capitalize the first word of a sentence or proper nouns like \"we,\" indicating a lack of mastery in basic writing conventions. Additionally, the student incorrectly infers unsupported details—such as beavers studying other animals—showing a tendency to introduce external information not present in the text, which suggests difficulty in distinguishing between explicit details and inferences. While they correctly identify factual cause-and-effect relationships in science texts, their performance on environmental benefit questions reveals a misunderstanding of how recycling supports Earth’s well-being, indicating a gap in connecting actions to broader environmental outcomes. Overall, the student shows solid comprehension of narrative structure and inference but lacks consistency in foundational writing conventions"
+  },
+  "18ab4558e4951eb0fa38834b29238cc56b7e2976": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a strong and consistent ability to analyze narrative texts, infer character emotions, and identify cause-and-effect relationships in both literary and natural science contexts, showing precise understanding of main ideas, central themes, and textual details; however, they exhibit persistent errors in capitalization rules and occasionally misidentify supporting details as central ideas or benefits. The student's primary strength lies in their ability to infer character emotions, such as Maya’s uncertainty, and to recognize cause-and-effect relationships in both stories and science passages, with multiple correct inferences supported by explicit or implied textual evidence. They also accurately identify factual, science-based information relevant to biological processes and environmental impacts, demonstrating solid comprehension of content-specific details. In contrast, the student struggles with capitalization conventions, such as failing to capitalize the first word of a sentence or the pronoun \"we,\" and occasionally misidentifies specific details as main ideas or benefits, showing a lack of distinction between supporting evidence and overarching themes. While they correctly interpret cause-and-effect in natural science contexts, they make an incorrect inference about beavers studying other animals, indicating a gap in reading for detail accuracy. Their performance is generally accurate and thoughtful, though inconsistent in applying foundational grammar rules and distinguishing between detail and theme."
+  },
+  "ecfe143d2edb2946480d6ab2bb439d9951db441b": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "102",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a strong and consistent ability to infer character emotions, identify cause-and-effect relationships in both narrative and natural science contexts, and apply foundational grammar rules, particularly in capitalization and logical sequencing, showing a high level of textual comprehension and analytical precision. Key strengths include accurately interpreting subtle emotional shifts in character dialogue, recognizing explicit and implied cause-and-effect relationships in both literary and scientific texts, and correctly identifying central themes and factual details that support overarching ideas. However, the student struggles with distinguishing between supporting details and central themes, misidentifies information not explicitly stated in the text (such as beavers studying other animals), and incorrectly applies capitalization rules or selects irrelevant details as concluding sentences. While the student consistently demonstrates accurate inference and logical reasoning, errors in identifying main ideas versus details and in applying grammatical conventions suggest areas for targeted instruction in synthesis and textual accuracy."
+  },
+  "3c15c88808be49290c2b24dd778a23e4034a1380": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "102",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a strong, consistent ability to infer character emotions, identify cause-and-effect relationships in both narrative and natural science contexts, and apply foundational grammar rules, particularly in capitalization, though exhibits notable inconsistencies in identifying central themes and concluding sentences. The student excels at interpreting subtle emotional shifts in character dialogue, such as Maya’s uncertainty in whispering “Maybe we should go home,” and accurately connects textual details to cause-and-effect outcomes in scientific passages, including the dam’s role in creating a deep pond or the underwater door’s function in blocking predators. Strengths are further evident in their capacity to evaluate source relevance and identify factual, science-based information about biological processes like a frog’s life cycle. However, the student frequently misidentifies central themes, selecting details over overarching messages, and struggles with recognizing concluding sentences that synthesize paragraph ideas, often choosing irrelevant or specific details instead. Additionally, the student incorrectly infers unsupported details—such as beavers studying other animals or the use of “we” in a sentence without proper capitalization—indicating a lack of precision in textual interpretation and rule application. While the student shows solid inferential and analytical skills in most contexts, their performance is inconsistent when it comes to distinguishing between supporting details and central ideas or identifying logical conclusions."
+  },
+  "e26021f1fae20e4d72748a659f6f1246ea9c98d8": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "102",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "111",
+      "113"
+    ],
+    "text": "The student demonstrates a strong, consistent ability to infer character emotions, identify cause-and-effect relationships in both narrative and natural science texts, and apply foundational grammar rules, particularly in capitalization, showing a solid grasp of textual evidence and logical reasoning at a Grade 3 level. Their primary strengths lie in interpreting subtle emotional shifts in character dialogue, recognizing explicit and implied cause-and-effect connections in both literary and scientific contexts, and accurately applying capitalization conventions. However, the student struggles with identifying central themes and main ideas, often confusing specific details with overarching messages, and frequently selects incorrect answers when required to synthesize broader concepts or distinguish between supporting details and central arguments. Additionally, they misidentify environmental benefits of recycling and fail to recognize unsupported inferences, such as beavers studying other animals, indicating a need for greater precision in textual evidence evaluation. While their performance in inference and cause-effect reasoning is accurate and consistent, their ability to generalize from details to themes remains inconsistent, suggesting a gap in higher-order synthesis skills."
+  },
+  "3a870cd60d0afa4d67f6f02bfe39566cc9e2fc74": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a strong, consistent ability to analyze narrative texts, infer character emotions and word meanings in context, and identify cause-and-effect relationships in both literary and natural science passages, showing precise comprehension of central themes, supporting details, and logical sequences. Key strengths include accurately inferring emotional shifts (e.g., Maya’s uncertainty), interpreting contextual vocabulary (e.g., \"fell over and over\"), recognizing cause-and-effect in both stories and science texts (e.g., beaver dam effects, underwater door function), and identifying central themes and logical sequences in narratives. The student occasionally misidentifies main ideas or details, such as selecting a specific detail over a central theme or choosing an unsupported inference (e.g., beavers studying other animals), and struggles with identifying factual benefits of recycling or concluding sentences that coherently summarize a paragraph. While the student consistently applies inference and comprehension skills in narrative and science contexts, errors in distinguishing between details and overarching ideas suggest some difficulty in synthesizing information into broader themes."
+  },
+  "1bf0ef1f943a214818abf0d5461f8a5eed364178": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "107",
+      "108",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a strong, consistent ability to analyze narrative texts, infer character emotions and word meanings in context, and identify cause-and-effect relationships in both literary and scientific contexts, showing precise comprehension of central themes, supporting details, and logical sequences. Key strengths include accurately inferring character emotions (e.g., Maya’s uncertainty), interpreting vocabulary through context (e.g., \"fell over and over\"), recognizing cause-and-effect in narratives (e.g., kite strength leading to longer flight), and identifying factual, relevant scientific information (e.g., dam function and frog life cycle). The student occasionally misidentifies main ideas or themes, selecting options that describe specific details rather than overarching messages, and struggles with distinguishing between supported inferences and unsupported assumptions (e.g., beavers studying other animals). While the student correctly identifies logical sequences and factual details, they inconsistently apply these skills to conclude paragraphs or evaluate sources, sometimes selecting irrelevant or overly specific information. Overall, the student’s performance reflects solid foundational literacy skills with notable accuracy in inference and comprehension, though some errors suggest difficulty in synthesizing broader themes or filtering out unsupported details."
+  },
+  "8f0665344ef8eec78abd8d36916a358f6eb5bccf": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "102",
+      "103",
+      "104",
+      "105",
+      "107",
+      "108",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a strong, consistent ability to infer character emotions, interpret word meanings in context, and identify cause-and-effect relationships across both narrative and natural science texts, showing precise comprehension of textual details and logical connections. Key strengths include accurately inferring subtle emotional shifts (e.g., Maya’s uncertainty), using context to determine word meanings (e.g., \"fell over and over\"), and recognizing cause-and-effect relationships in both stories and scientific passages (e.g., dam function, beaver impact on water flow, planting leading to seed purchase). The student also effectively identifies central ideas and factual details relevant to scientific topics, such as frog life cycles and environmental benefits of recycling. However, the student struggles with identifying overarching themes and distinguishing between supporting details and central ideas, as evidenced by selecting a detail-based option instead of a thematic summary. Additionally, the student occasionally selects incorrect answers when the passage does not support a particular detail, such as the claim about beavers studying other animals or a sentence that introduces irrelevant specifics."
+  },
+  "6155596ee181372cdff63bda2f94e710323323eb": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "102",
+      "103",
+      "104",
+      "105",
+      "107",
+      "108",
+      "110",
+      "111",
+      "112"
+    ],
+    "text": "The student demonstrates a strong, highly accurate command of inferential reading, contextual vocabulary, and cause-and-effect reasoning across narrative and science texts, consistently identifying subtle emotional shifts, logical sequences, and text-based cause-and-effect relationships with precision. Key strengths include the ability to infer character emotions from subtle textual cues, interpret word meanings in context, and recognize cause-and-effect relationships in both narrative and natural science passages. The student also effectively identifies central themes and supports them with key textual details, and accurately evaluates scientific sources for relevance and factual accuracy. However, the student occasionally misidentifies central ideas as details and selects options that are factually unsupported or irrelevant to the main argument, such as choosing a detail about beavers studying other animals or a specific, off-topic sentence as a concluding statement. These errors suggest inconsistent application of synthesis and summary skills, particularly in distinguishing between explicit details and overarching themes."
+  },
+  "f7048e64673785c8aed74409a2a26dac4e83c628": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a strong, consistent ability to analyze narrative texts, infer character emotions and word meanings in context, and identify cause-and-effect relationships across both literary and natural science passages, showing precise comprehension of central themes, supporting details, and logical sequences. Key strengths include accurate inference of character emotions (e.g., Maya’s uncertainty), contextual word meaning (e.g., \"fell over and over\"), and identification of cause-and-effect in both narrative and scientific contexts, as well as correct application of capitalization rules and selection of thematic conclusions that summarize key ideas. The student occasionally misidentifies central themes or makes errors in logical sequence, such as selecting a contrasting sentence instead of a sequential one, and struggles with distinguishing factual information from fictional content, as seen in the incorrect evaluation of a talking frog story. While the student correctly identifies environmental benefits of recycling, they demonstrate uncertainty in determining relevance and accuracy of sources, particularly when evaluating fictional versus factual content. Overall, the student’s performance reflects solid foundational skills in reading comprehension and inference, with minor inconsistencies in source evaluation and sequence logic."
+  },
+  "52ac9d178e93fb950e44e922ef01da03c144ab5a": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "105",
+      "106",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a strong, consistent ability to analyze narrative texts, infer character emotions and word meanings in context, and identify central themes and cause-and-effect relationships, showing precise comprehension of literary and scientific elements with clear attention to textual details. Key strengths include accurate inference of character emotions (e.g., Maya’s doubt), correct identification of contextual word meanings (e.g., \"fell over and over\"), and effective application of capitalization rules; the student also correctly identifies logical sequences and concluding sentences that summarize main ideas. However, the student struggles with distinguishing central themes from general facts and misidentifies cause-and-effect relationships in environmental contexts, such as confusing beaver tools with human-made tools; there is also an inconsistency in sequence reasoning, where a contrast is incorrectly presented as a logical sequence. While the student correctly evaluates factual content in science and environmental texts, they occasionally select options that are factually accurate but not thematically central, indicating a need for deeper synthesis of text-based evidence. Overall, the student’s performance reflects solid foundational skills in reading comprehension and inference, though precision in thematic analysis and sequence logic requires further development."
+  },
+  "dba18a928400952b99fbfc18838675d06173cbbd": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "105",
+      "106",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a strong, consistent command of narrative comprehension, inference, and textual detail analysis at a Grade 3 level, showing precise ability to identify main ideas, interpret character emotions, and use context to determine word meanings, while also accurately applying capitalization rules and recognizing cause-and-effect relationships in both narrative and natural science contexts. Key strengths include the accurate inference of character emotions (e.g., Maya’s doubt), correct identification of central themes and word meanings in context, and the ability to draw logical conclusions from cause-and-effect sequences and factual details in environmental texts. The student occasionally misidentifies central themes and struggles with logical sequencing when contrast is introduced instead of progression, such as in the planting sequence, indicating a need for refinement in understanding narrative flow. While the student correctly evaluates factual versus fictional sources and identifies environmental benefits of recycling, they inconsistently apply thematic synthesis, as seen in the incorrect selection of a general fact over a central theme. Evidence for both strengths and weaknesses is consistent across multiple items, supporting a reliable but not flawless performance in reading and writing comprehension."
+  },
+  "939d51242afc42fceda653263a911ceb37e5f92e": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "105",
+      "106",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a strong, consistent ability to analyze narrative texts at a Grade 3 level, showing precise comprehension of main ideas, character emotions, contextual word meanings, and central themes through accurate inference and synthesis of textual details. Key strengths include reliably identifying character emotions—such as Maya’s doubt in the kite story—inferring word meanings from context, recognizing cause-and-effect relationships in both narrative and natural science passages, and selecting concluding sentences that logically summarize paragraph content. The student also shows solid understanding of factual accuracy in informational texts, correctly distinguishing between fictional and factual sources and identifying environmental benefits of recycling. However, the student occasionally misidentifies central themes and struggles with logical sequence and cause-and-effect in simple narratives, such as when selecting an option that incorrectly contrasts planting and buying seeds. While the student consistently selects correct inferences and summaries, one instance of a general fact being chosen over a central theme suggests a need for deeper thematic analysis."
+  },
+  "56594f8df6214d4a7c796b0236a9aaca2a1e8964": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a strong, consistent command of narrative comprehension, inference, and textual analysis at a Grade 3 level, showing precise ability to identify main ideas, interpret character emotions, infer word meanings in context, and recognize cause-and-effect relationships across both literary and natural science texts. Key strengths include accurate inference of character emotions (e.g., Maya’s uncertainty), effective use of context to determine word meanings (e.g., \"fell over and over\"), and clear identification of cause-and-effect relationships in both narrative and science passages. The student also correctly applies capitalization rules and identifies logical sequences and concluding sentences that coherently summarize a paragraph’s central ideas. However, the student occasionally selects incorrect options when identifying central themes or evaluating source relevance, such as choosing a general fact over a central theme or selecting a fictional source as valid for biological facts. There is some uncertainty in one item where a contrast is incorrectly identified as part of a logical sequence, suggesting a need for further development in sequencing and narrative flow understanding."
+  },
+  "cbdbc792030d13d1e78c7200dea547d69fcac8fa": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "105",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a strong, consistent command of narrative comprehension, inference, and textual analysis at a Grade 3 level, showing precise ability to identify main ideas, interpret character emotions, infer word meanings in context, and recognize cause-and-effect relationships in both narrative and natural science texts. Key strengths include accurate inference of character emotions (e.g., Maya’s doubt), correct identification of contextual word meanings (e.g., \"fell over and over\"), and solid understanding of central themes and logical sequences in stories. The student also correctly applies capitalization rules and identifies factual environmental benefits of recycling, demonstrating reliable comprehension of both literary and informational texts. However, the student occasionally selects incorrect options when identifying central themes or logical sequences, such as choosing a general fact over a thematic point or misinterpreting cause-and-effect relationships involving beavers and human tools. There is some uncertainty in the student’s ability to evaluate source credibility, as evidenced by an incorrect selection involving a fictional story about a talking frog prince, though this may reflect a minor gap in source assessment rather than a broader deficiency."
+  },
+  "2fa7181a96ab632f2667923da47c58a87559131e": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "105",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "113"
+    ],
+    "text": "The student demonstrates a strong, consistent command of narrative comprehension, inference, and textual analysis at a Grade 3 level, showing precise ability to identify main ideas, interpret character emotions, infer word meanings in context, and recognize cause-and-effect relationships in both narrative and natural science texts. Key strengths include accurate inference of character emotions (e.g., Maya’s doubt), effective use of context to determine word meanings (e.g., “fell over and over”), and solid understanding of central themes and logical sequences in stories. The student also correctly applies capitalization rules and identifies factual environmental benefits of recycling, indicating strong foundational literacy skills. However, the student occasionally selects incorrect options when identifying central themes or logical sequences, such as choosing a general fact over a thematic point or misrepresenting cause-and-effect relationships involving beavers and human tools. There is some uncertainty in the interpretation of a sequence item involving planting and buying seeds, as the selected response indicates a contrast rather than a logical progression, suggesting a minor gap in sequencing accuracy."
+  },
+  "c6d468c87892e81608febcb5184fc34edb95c07c": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "105",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "113"
+    ],
+    "text": "The student demonstrates a strong and consistent ability to analyze narrative texts, infer character emotions, identify central themes, and interpret cause-and-effect relationships in both literary and scientific contexts, showing precise comprehension of textual details and logical sequencing. Key strengths include accurately inferring subtle emotional shifts (e.g., Maya’s doubt), identifying central themes through synthesis of key events, correctly applying capitalization rules, and recognizing factual environmental benefits of recycling. The student also correctly infers natural science cause-and-effect relationships, such as how dams slow water to form ponds, and identifies logical sequences in narratives. However, the student occasionally selects incorrect options when distinguishing between central themes and general facts, and struggles with identifying logical sequence when contrast is introduced instead of progression (e.g., planting after buying seeds). There is some uncertainty in the student’s ability to interpret character motivations or emotional shifts when the text does not explicitly state them, though this is not consistently demonstrated across items."
+  },
+  "11c3113c9f15343a0146d7100f1dedac0752b5f3": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a strong and consistent ability to analyze narrative texts, infer character emotions and word meanings in context, and identify cause-and-effect relationships in both literary and natural science passages, showing precise comprehension of central themes, supporting details, and logical sequences. Key strengths include accurately inferring emotional shifts (e.g., Maya’s doubt), interpreting contextual vocabulary (e.g., \"fell over and over\"), recognizing cause-and-effect in environmental scenarios (e.g., beavers building dams), and applying capitalization rules correctly. The student occasionally misidentifies central themes and struggles with logical sequencing, such as when a contrast is incorrectly presented as a sequence in a planting narrative, and shows uncertainty in evaluating the factual accuracy of fictional sources, like a talking frog prince story. While the student correctly identifies factual environmental benefits of recycling, they inconsistently apply reasoning in narrative flow and source evaluation, indicating some gaps in inferential precision and contextual judgment."
+  },
+  "fa3725095f8d7dc9ef104bcbb0a00fcdf3e1bccc": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a strong and consistent ability to analyze narrative texts, infer character emotions, identify cause-and-effect relationships, and interpret central themes, with particular precision in recognizing subtle emotional shifts, textual details, and logical sequences in both fiction and natural science contexts. Key strengths include accurately inferring character emotions—such as Maya’s doubt in the kite story—understanding cause-and-effect in both narrative and scientific passages, and correctly applying capitalization rules and identifying factual environmental benefits of recycling. The student occasionally struggles with identifying logical sequences in narratives, as evidenced by an incorrect choice that contradicts the natural progression of planting after buying seeds, and shows limited ability to evaluate the factual accuracy of fictional sources, such as a talking frog prince story, which lacks real-world biological relevance. While the student correctly identifies central themes and supporting details in most cases, one incorrect response to a theme question suggests a slight difficulty in distinguishing between general facts and the text’s core message. Overall, the student’s performance is highly accurate in inferential and analytical tasks but shows minor inconsistencies in sequence and source evaluation."
+  },
+  "a83690e6ba08223c92dadd6df03efc4662d20f21": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "102",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a strong, consistent command of narrative comprehension, inference, and cause-and-effect reasoning across both literary and natural science texts, with particular precision in identifying character emotions, central themes, and textual cause-and-effect relationships. Their main strengths include accurately inferring character emotions (e.g., Maya’s doubt), recognizing cause-and-effect in natural science contexts (e.g., beaver dam formation, underwater door function), and correctly applying capitalization rules and identifying factual environmental benefits of recycling. The student occasionally selects incorrect options when general facts are presented as central themes or when evaluating source relevance, indicating some difficulty distinguishing between surface details and overarching messages. While they consistently infer key textual details, they show uncertainty in identifying the central theme when it requires synthesis beyond explicit statements, suggesting a need for further development in thematic analysis. There is no evidence of misunderstanding in factual details or procedural rules, and their performance reflects a solid grasp of foundational ELA skills."
+  },
+  "91a0cd6ff46569582678b50f29b8d8ea0375654d": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": [
+      "101",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "112",
+      "113"
+    ],
+    "text": "The student demonstrates a strong, consistent ability to analyze narrative texts, infer cause-and-effect relationships in both literary and natural science contexts, and apply foundational language conventions, showing a high level of precision in identifying main ideas, central themes, and factual details. Their primary strengths lie in accurately interpreting cause-and-effect relationships in both fictional narratives and scientific passages, correctly inferring central themes from character actions and environmental impacts, and applying proper capitalization rules in writing. The student occasionally selects incorrect options when identifying general facts or themes not directly tied to the central message, and shows limited ability to evaluate the factual accuracy of non-scientific or fictional sources. While they correctly identify key environmental benefits of recycling, they struggle with distinguishing between factual details and general statements, particularly when those statements are not explicitly supported by the text. There is some uncertainty in their ability to determine the central theme when multiple details are present, as one incorrect response suggests a possible overgeneralization. Overall, the student performs with accuracy and consistency in inferential and analytical tasks but requires further development in source evaluation and theme synthesis."
+  },
+  "5a9400c630f7a0a0fec67b482f2336d97b3f837e": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": null,
+    "text": "The student demonstrates a strong, consistent ability to identify main ideas, infer character emotions and cause-and-effect relationships, and apply grammatical conventions, with a minor weakness in distinguishing direct from indirect effects in environmental texts and one incorrect emotional inference."
+  },
+  "5c621e0126f6d4bf80c4b8e4d4bedd2501a8dd68": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": null,
+    "text": "You do a great job reading stories and science texts. You can find the main idea, guess what characters feel, and understand what happens because of what else happens. You use capital letters correctly and pay close attention to details. You sometimes make a small mistake when guessing how a character feels or when figuring out what causes something to happen in a science story. But overall, you’re doing very well and showing strong reading skills. Keep going—you’re doing great!"
+  },
+  "6b2e3575e28dcd5a1a95239331ec34eef1df5e9e": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": null,
+    "text": "The student demonstrates strong comprehension of narrative and scientific texts, including accurate inference of character emotions, contextual vocabulary, and cause-and-effect relationships, but struggles to identify main ideas when presented as details and often selects unsupported or irrelevant information due to difficulty distinguishing between factual details and broader themes."
+  },
+  "3b76d319f109912102b3dcd085a424959788f469": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": null,
+    "text": "You do a great job reading stories and science texts. You can figure out how characters feel, what words mean in context, and how things cause other things to happen. You can also find facts about frogs, beavers, and how water moves. Sometimes, you miss the big idea when the choices are just small details. You also need to watch capital letters and pick the right ending sentence to finish a paragraph. Keep working on that, and you’ll get even better!"
+  },
+  "67946e509e27178188c04df8fd9c7212b6b4d5a7": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": null,
+    "text": "The student demonstrates strong narrative comprehension, inference, and cause-and-effect reasoning, particularly in identifying character emotions and central themes, but occasionally struggles with logical sequence and distinguishing between central themes and general facts."
+  },
+  "df4cc1efca0d3bef3519abeef8aca6c07fd494e0": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "item_ids": null,
+    "text": "You do a great job reading stories and understanding what happens in them. You can tell how characters feel, like when Maya is unsure, and you can find the main idea of a story. You also understand cause and effect, like how one thing leads to another in both stories and science. You know when to use capital letters and can find details that match the main point. Sometimes you pick the wrong answer when choosing between a main idea and a simple fact, and you still need to work on the order of events in a story. But you’re doing well overall and keep getting better!"
+  },
+  "52d9b5df5b7bdbdf329496a3aecb097ae66cbb26": {
+    "model": "google/gemma-3-4b-it",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "Overall, this Grade 3 student demonstrated a remarkably strong and consistently proficient understanding of foundational English Language Arts and Literacy skills. The student consistently excelled at tasks requiring close reading, particularly when identifying overarching themes and morals within narrative texts, as evidenced by several correct responses regarding character emotions and the central ideas of stories. Furthermore, the student displayed a clear ability to accurately determine word meanings in context, establish cause-and-effect relationships, and synthesize information from both narrative and nonfiction passages – notably in questions about dam construction and frog development.  However, the student occasionally struggled with inferential reasoning, particularly when interpreting the broader implications of textual details, as shown by the incorrect response regarding beavers and their environment.  Despite this minor area of weakness, the student demonstrated a solid grasp of grammar conventions, successfully applying capitalization rules and transitional words to construct coherent sentences. Finally, the student’s ability to identify relevant sources and connect supporting details to central ideas regarding environmental responsibility was consistently accurate and thoughtfully executed."
+  },
+  "1a2ac9de032233486b83dbb882e4ba0d2f8988b6": {
+    "model": "google/gemma-3-4b-it",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "Overall, this Grade 3 student demonstrates a remarkably strong and consistently accurate understanding of foundational English Language Arts and Literacy skills. The student consistently excels at identifying textual evidence to support answers, particularly when inferential reasoning and close reading are required, as evidenced by their correct responses regarding Maya’s emotional state, the chaotic kite movement, and the function of the underwater door. Furthermore, the student displays a solid grasp of cause-and-effect relationships and accurately utilizes transitional words like “so” to establish logical connections. However, the student occasionally struggles with synthesizing information to identify overarching themes or central ideas, frequently focusing on specific details rather than the broader message of a passage. Notably, the student also exhibits a need for more careful attention to detail regarding grammatical conventions, as demonstrated by the incorrect capitalization choices. Finally, while proficient in selecting relevant information, the student sometimes misses opportunities to connect details to broader concepts of environmental responsibility."
+  },
+  "678e62f4b557a39731208608986b47f8fced3022": {
+    "model": "google/gemma-3-4b-it",
+    "item_ids": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "text": "Overall, this Grade 3 student demonstrated a remarkably strong and consistently accurate understanding of foundational English Language Arts and Literacy skills. The student consistently excelled at tasks requiring close reading, inferential reasoning, and the ability to extract precise details from narrative and nonfiction passages, particularly when directly supported by textual evidence. Notably, the student demonstrated a keen aptitude for identifying character emotions, determining word meanings within context, recognizing cause-and-effect relationships, and correctly applying capitalization rules. However, the student occasionally struggled with synthesizing information to articulate overarching themes or central ideas, sometimes focusing on supporting details rather than the core message. Furthermore, the student exhibited a slight hesitancy in applying transitional words to establish logical connections between ideas, and appeared less adept at evaluating sources for research purposes."
+  },
+  "841757b4d378dfa1fd7caf3cf2f08d0d110f6599": {
+    "model": "google/gemma-3-4b-it",
+    "item_ids": null,
+    "text": "This Grade 3 student consistently demonstrated strong foundational ELA skills, particularly in close reading, determining word meanings, and synthesizing information, while occasionally needing support with inferential reasoning."
+  },
+  "5933045078d96f0ee5e8573f1f3a13ebff58695b": {
+    "model": "google/gemma-3-4b-it",
+    "item_ids": null,
+    "text": "Here’s a rewritten summary for the Grade 3 student, keeping it friendly, honest, and easy to understand:\n\n“You did a really great job in English Language Arts! You’re very good at reading closely and understanding what stories are about, like how characters feel and the main ideas. You also do a fantastic job figuring out what words mean and connecting ideas from different kinds of writing, like stories and information about animals. Sometimes, you need a little extra help thinking about what things *really* mean when you read, but you’re getting better at it. You’re also really good at using correct grammar, like using capitals and joining sentences together. And you always do a thoughtful job when talking about taking care of our environment!”"
+  },
+  "3752f19e129d7ef7cd8fd5f12e2b7b4111f63682": {
+    "model": "google/gemma-3-4b-it",
+    "item_ids": null,
+    "text": "This Grade 3 student demonstrates a strong foundation in reading comprehension, particularly in identifying textual evidence and cause-and-effect relationships, while needing to develop their ability to synthesize information and consistently apply grammatical conventions."
+  },
+  "5de5c0737776e710eff9c1257a545dc36048abc7": {
+    "model": "google/gemma-3-4b-it",
+    "item_ids": null,
+    "text": "Here’s a rewritten summary for the Grade 3 student, keeping it kind, honest, and easy to understand:\n\n“You are doing a really great job with reading! You’re very good at finding clues in the story to answer questions, like understanding how Maya felt or what happened with the kite. You also do a good job showing how things are connected with words like “so.”  Sometimes, you need to think a little bigger about the whole story and what it means.  You can also work on being extra careful with your writing, especially with capitals. Keep practicing, and you’ll continue to grow as a reader and writer!”"
+  },
+  "28af294ca804970bd9684756ba86c3d772629c09": {
+    "model": "google/gemma-3-4b-it",
+    "item_ids": null,
+    "text": "This Grade 3 student consistently demonstrates a strong foundation in reading comprehension, including detailed analysis and accurate application of grammar rules, while needing further development in synthesizing information to identify central themes and evaluating sources for research."
+  },
+  "72ee6573114d35926857a0a298952784c2cd055f": {
+    "model": "google/gemma-3-4b-it",
+    "item_ids": null,
+    "text": "Okay, here’s a rewritten summary for the Grade 3 student, aiming for clarity, kindness, and directness, based on the provided text:\n\n“You did a really great job with reading! You understand stories very well and can find important details in them. You’re also really good at figuring out how characters feel and understanding what words mean when you read them. You’re strong at seeing how things happen one after another. Sometimes, you need to think a little more about the main idea of a story – it’s like finding the most important part. Also, you can work on using words like ‘and’ and ‘because’ to connect your ideas better. Keep practicing, and you’ll continue to grow!” \n\n---\n\nWould you like me to adjust this further, perhaps focusing on a specific area or adding a little encouragement?"
+  }
+}

@@ -10,8 +10,8 @@ Run one at a time from the repository root:
 For the judgment, the target (an elephant) should win, so target_wins = 1.
 With log-probabilities, p_target is close to 1 and position_effect shows how
 much the model prefers answer 1 regardless of content. With text answers
-(gpt-6-luna), both orders are run, the result comes from one order chosen at
-random, and orders_agree shows whether the two orders gave the same choice.
+(gpt-6-luna), each order is printed as its own judgment, and orders_agree
+shows whether the two orders gave the same choice.
 """
 
 import sys
@@ -37,8 +37,8 @@ print(llm.generate("In one sentence, what does a third grader need to know to fi
 
 print("\n--- judgment ---")
 build = lambda a, b: f"Which animal is larger?\n1. {a}\n2. {b}\nAnswer with only 1 or 2.\nAnswer:"
-r = pairwise(llm, build, "an elephant", "a mouse")
-print({k: round(v, 3) if isinstance(v, float) else v for k, v in r.items()})
+for r in iit.judge.expand({}, pairwise(llm, build, "an elephant", "a mouse")):
+    print({k: round(v, 3) if isinstance(v, float) else v for k, v in r.items()})
 print("log-probabilities" if llm.uses_logprobs else "text answers (no log-probabilities)")
 
 print("\n--- interpretation of one item ---")

@@ -92,7 +92,7 @@ def _api(answer_fn):
     """An APILLM whose API refuses log-probabilities and answers with answer_fn(prompt)."""
     from types import SimpleNamespace as NS
     llm = iit.APILLM.__new__(iit.APILLM)
-    llm.model_id, llm.logprobs = "m", None
+    llm.model_id, llm.logprobs, llm.text_orders = "m", None, "separate"
 
     def chat(prompt, n, **kw):
         if kw.get("logprobs"):
@@ -102,30 +102,39 @@ def _api(answer_fn):
     return llm
 
 
-def test_text_mode_uses_one_random_order_and_saves_both(capsys):
+def test_text_mode_separate_and_random_orders(capsys):
     import random
     build = lambda a, b: f"1. {a}\n2. {b}"
     llm = _api(lambda p: "1" if p.startswith("1. right") else "2")      # always picks "right"
     r = judge.pairwise(llm, build, "right", "wrong", rng=random.Random(0))
-    assert "Log-probabilities could not be read" in capsys.readouterr().out
-    assert llm.logprobs is False and r["mode"] == "text"
-    assert r["target_wins"] == 1.0 and r["orders_agree"] == 1
-    assert r["vote_1"] == 1 and r["vote_2"] == 1 and r["answer_1"] == "1"
+    out = capsys.readouterr().out
+    assert "Log-probabilities could not be read" in out and 'text_orders="separate"' in out
+    rows = judge.expand({"pair": 7}, r)                                    # default: one row per order
+    assert [x["order_used"] for x in rows] == [1, 2] and all(x["pair"] == 7 for x in rows)
+    assert all(x["target_wins"] == 1.0 and x["orders_agree"] == 1 for x in rows)
+    assert rows[0]["answer_1"] == "1" and rows[0]["answer_2"] == "2"
 
     pos = _api(lambda p: "1")                                            # position only
+    rows = judge.expand({}, judge.pairwise(pos, build, "right", "wrong"))
+    assert [x["target_wins"] for x in rows] == [1.0, 0.0] and rows[0]["orders_agree"] == 0
+
+    pos.text_orders = "random"                                           # one random order per pair
     wins = [judge.pairwise(pos, build, "right", "wrong", rng=random.Random(s))["target_wins"]
             for s in range(40)]
-    assert set(wins) == {0.0, 1.0} and 0.2 < np.mean(wins) < 0.8          # noise, not bias
-    r = judge.pairwise(pos, build, "right", "wrong", rng=random.Random(0))
-    assert r["orders_agree"] == 0
-    same = judge.pairwise(pos, build, "right", "wrong", rng=random.Random(0))
-    assert same["order_used"] == r["order_used"]                          # seeded
+    assert set(wins) == {0.0, 1.0} and 0.2 < np.mean(wins) < 0.8
+    a = judge.pairwise(pos, build, "right", "wrong", rng=random.Random(0))
+    b = judge.pairwise(pos, build, "right", "wrong", rng=random.Random(0))
+    assert a["order_used"] == b["order_used"] and len(judge.expand({}, a)) == 1
 
-    res = judge.rotated_choice(pos_letters := _api(lambda p: "A"), str,
-                               [("A", "x"), ("B", "y"), ("C", "z"), ("D", "w")],
-                               rng=random.Random(1))
+    opts = [("A", "x"), ("B", "y"), ("C", "z"), ("D", "w")]
+    letters = _api(lambda p: "A")
+    res = judge.rotated_choice(letters, str, opts)
+    parts = res["separate_rows"]
+    assert len(parts) == 4 and sorted(p["rotation_used"] for p in parts) == [0, 1, 2, 3]
+    assert sorted(max(p["probs"], key=p["probs"].get) for p in parts) == ["A", "B", "C", "D"]
+    letters.text_orders = "random"
+    res = judge.rotated_choice(letters, str, opts, rng=random.Random(1))
     assert sorted(res["probs"].values()) == [0, 0, 0, 1] and res["rotations_agree"] == 0
-    assert all(b["answer"] == "A" for b in res["by_rotation"])
 
 
 def test_debias_off_runs_one_order(capsys):
@@ -147,7 +156,7 @@ def test_api_single_token_logprobs_fall_back_to_text():
     import random
     from types import SimpleNamespace as NS
     llm = iit.APILLM.__new__(iit.APILLM)
-    llm.model_id, llm.logprobs, llm.top_logprobs = "m", None, 5
+    llm.model_id, llm.logprobs, llm.top_logprobs, llm.text_orders = "m", None, 5, "separate"
 
     def chat(prompt, n, **kw):
         ans = "1" if prompt.startswith("1. right") else "2"
@@ -157,7 +166,8 @@ def test_api_single_token_logprobs_fall_back_to_text():
         return NS(choices=[NS(message=NS(content=ans))])
     llm._chat = chat
     r = judge.pairwise(llm, lambda a, b: f"1. {a}\n2. {b}", "right", "wrong", rng=random.Random(0))
-    assert r["mode"] == "text" and r["target_wins"] == 1.0 and llm.logprobs is False
+    rows = judge.expand({}, r)
+    assert llm.logprobs is False and all(x["mode"] == "text" and x["target_wins"] == 1.0 for x in rows)
 
 
 def test_floored_labels_are_counted_and_reported(capsys):

@@ -20,7 +20,7 @@ import random
 
 import pandas as pd
 
-from .judge import order_report, order_settings, pairwise
+from .judge import expand, order_report, order_settings, pairwise
 from .utils import print_once, previous_rows, save_csv, text_hash
 
 _KEY = ["x_version", "ab_version", "student_id", "b_student", "texts"]
@@ -80,10 +80,10 @@ def version_agreement(students, judge, subject, grade, x_versions, ab_versions, 
     order = order_settings(judge, debias, seed)
     for n, t in enumerate(todo, start=1):
         build = lambda a, b, x=t["X"]: prompt_agreement(x, a, b, subject, grade)
-        rows.append({**{c: t[c] for c in _KEY},
+        rows.extend(expand({**{c: t[c] for c in _KEY},
                      "words_X": len(t["X"].split()), "words_A": len(t["A"].split()),
                      "words_B": len(t["B"].split()),
-                     **pairwise(judge, build, t["A"], t["B"], **order)})
+                     }, pairwise(judge, build, t["A"], t["B"], **order)))
         if out_path and n % save_every == 0:
             save_csv(rows, out_path)
         if n % 200 == 0 or n == len(todo):

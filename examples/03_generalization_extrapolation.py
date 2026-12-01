@@ -19,7 +19,7 @@ from iit import validate_generalization as vg
 
 SUBJECT = "English Language Arts and Literacy"
 GRADE = "Grade 3"
-OUT = "outputs"
+OUT = "examples/example_output"
 CACHE = f"{OUT}/summary_cache.json"
 MAX_STUDENTS = 3            # None for all students
 

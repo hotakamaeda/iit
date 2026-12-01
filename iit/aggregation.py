@@ -34,8 +34,8 @@ import os
 import numpy as np
 import pandas as pd
 
-from .judge import order_report, order_settings, pairwise
-from .utils import print_once, save_csv
+from .judge import expand, order_report, order_settings, pairwise
+from .utils import previous_rows, print_once, save_csv
 
 _KEY = ["student_id", "rep", "x", "a", "b"]
 
@@ -130,11 +130,8 @@ def judge_triplets(students, judge, subject, grade, seed=0, debias=True, reps=No
     """
     print("\n--- item aggregation: language model judge ---")
     trip = _triplets(students, reps)
-    prev = []
-    if out_path and os.path.exists(out_path):
-        prev = pd.read_csv(out_path, dtype={"student_id": str, "texts": str}).to_dict("records")
     wanted = {tuple(_base_row(t)[c] for c in _KEY + ["texts"]) for t in trip}
-    rows = [r for r in prev if tuple(r[c] for c in _KEY + ["texts"]) in wanted]
+    rows = previous_rows(out_path, _KEY + ["texts"], wanted, {"student_id": str})
     done = {tuple(r[c] for c in _KEY + ["texts"]) for r in rows}
     todo = [t for t in trip if tuple(_base_row(t)[c] for c in _KEY + ["texts"]) not in done]
     print(f"  {len(trip)} triplets, {len(rows)} already judged, {len(todo)} to judge")
@@ -142,7 +139,7 @@ def judge_triplets(students, judge, subject, grade, seed=0, debias=True, reps=No
     order = order_settings(judge, debias, seed)
     for n, t in enumerate(todo, start=1):
         build = lambda a, b, x=t["X"]: prompt_aggregation(x, a, b, subject, grade)
-        rows.append({**_base_row(t), **pairwise(judge, build, t["A"], t["B"], **order)})
+        rows.extend(expand(_base_row(t), pairwise(judge, build, t["A"], t["B"], **order)))
         if out_path and n % save_every == 0:
             save_csv(rows, out_path)
         if n % 100 == 0 or n == len(todo):

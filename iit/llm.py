@@ -14,7 +14,10 @@ label_logprobs works in one of two modes.
                      the raw logits, which is what the debiasing in iit.judge uses.
     logprobs=False   for models that do not return logits or token log-probabilities.
                      iit.judge then asks for a short answer with generate() and reads
-                     the first label in it. See iit.judge for how orders are handled.
+                     the first label in it. text_orders decides how the two
+                     presentation orders are saved: "separate" (default) keeps each
+                     order as its own judgment, and "random" keeps one order chosen
+                     at random. See iit.judge.
 
 Defaults are set up and tested for
 
@@ -73,12 +76,14 @@ class LocalLLM:
     max_input_tokens skips prompts that are too long instead of truncating them.
     """
 
-    def __init__(self, model_id, bits=16, device=None, max_input_tokens=None, logprobs=True):
+    def __init__(self, model_id, bits=16, device=None, max_input_tokens=None, logprobs=True,
+                 text_orders="separate"):
         import torch
         from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
 
         self.model_id = model_id
         self.logprobs = logprobs
+        self.text_orders = text_orders
         self.device = device or ("cuda" if torch.cuda.is_available() else "cpu")
         self.max_input_tokens = max_input_tokens
         dtype = (torch.bfloat16 if self.device == "cuda" and torch.cuda.is_bf16_supported()
@@ -183,12 +188,13 @@ class APILLM:
 
     def __init__(self, model="gpt-6-luna", base_url=None, api_key=None, logprobs=None,
                  reasoning_effort="none", temperature=None,
-                 max_tokens_arg="max_completion_tokens", top_logprobs=5):
+                 max_tokens_arg="max_completion_tokens", top_logprobs=5, text_orders="separate"):
         from openai import OpenAI
         self.model_id = model
         self.client = OpenAI(base_url=base_url,
                              api_key=api_key or os.environ.get("OPENAI_API_KEY"))
         self.logprobs = logprobs
+        self.text_orders = text_orders
         self.reasoning_effort = reasoning_effort
         self.temperature = temperature
         self.max_tokens_arg = max_tokens_arg
