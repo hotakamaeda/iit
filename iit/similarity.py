@@ -10,7 +10,8 @@ The default embeddings are DeBERTa-v3-large at layer 18. Inverse document
 frequency weights are computed over the texts being compared, so wording that
 every summary shares counts less.
 
-Install with: pip install bert-score
+BERTScore needs the [local] install. It runs fastest on a GPU, and a CPU is
+practical for small runs such as the example data.
 
 PyTorch older than 2.6 cannot load the official DeBERTa-v3-large weights,
 which are stored as a .bin file. With the default model and an older PyTorch,
@@ -21,10 +22,15 @@ the model repository's conversion branch into models/deberta-v3-large.
 from collections import Counter, defaultdict
 from math import log
 
+from .utils import missing_local
+
 
 def download_deberta(local_dir="models/deberta-v3-large"):
     """Download DeBERTa-v3-large as safetensors and return the folder to pass as model_type."""
-    from huggingface_hub import snapshot_download
+    try:
+        from huggingface_hub import snapshot_download
+    except ImportError as e:
+        raise missing_local("download_deberta", e) from None
     return snapshot_download("microsoft/deberta-v3-large", revision="refs/pr/4",
                              local_dir=local_dir, ignore_patterns=["*.bin", "*.h5", "*.msgpack"])
 
@@ -45,7 +51,10 @@ class BERTScoreJudge:
 
     def __init__(self, model_type="microsoft/deberta-v3-large", num_layers=18, device=None,
                  metric="F"):
-        from bert_score import BERTScorer
+        try:
+            from bert_score import BERTScorer
+        except ImportError as e:
+            raise missing_local("BERTScoreJudge", e) from None
         if model_type == "microsoft/deberta-v3-large" and _torch_older_than(2, 6):
             print("  PyTorch is older than 2.6, so DeBERTa-v3-large is loaded from its "
                   "safetensors copy (models/deberta-v3-large)")

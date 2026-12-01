@@ -8,6 +8,20 @@ import pandas as pd
 
 
 # ---------------------------------------------------------------------------
+# Optional dependencies
+# ---------------------------------------------------------------------------
+
+INSTALL_LOCAL = 'pip install "iit[local] @ git+https://github.com/hotakamaeda/iit.git"'
+
+
+def missing_local(what, error):
+    """A clear error for a feature that needs the [local] install."""
+    return ImportError(f"{what} needs packages that are not installed ({error.name}). Install them "
+                       f"with\n    {INSTALL_LOCAL}\nOn a GPU, install PyTorch with CUDA first "
+                       f"(see pytorch.org).")
+
+
+# ---------------------------------------------------------------------------
 # Prompt logging
 # ---------------------------------------------------------------------------
 

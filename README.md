@@ -27,26 +27,28 @@ IIT reports test performance as text instead of a single score. A language model
 
 - Other item types, such as multiple select, matching, constructed response, or items scored with partial credit.
 - Items with more than one correct answer.
-- Images, audio, or video in items or passages. Only text is used.
-- Thresholds for deciding whether validity evidence is sufficient. The package reports the evidence, and judging it is up to the user.
+- Images, audio, tables, or video in items or passages. Only text is used.
 
 The prompts are written in English and were developed for a grade 3 English language arts test. Other subjects and grades are set through the `subject` and `grade` arguments, but have not been studied.
 
 ## Install
 
-To run models on your own GPU, install PyTorch with CUDA first. On Windows in particular, a plain `pip install torch` installs a version without GPU support. Pick the command for your system at [pytorch.org](https://pytorch.org/get-started/locally/), for example:
+Choose one of two installs, depending on whether you will run models on your own computer.
+
+**API models only.** No GPU needed, and it works on any computer:
+
+``` bash
+pip install "iit @ git+https://github.com/hotakamaeda/iit.git"
+```
+
+**Local models and BERTScore**, run on your own GPU (a CPU works for small runs). Install PyTorch with CUDA first. On Windows in particular, a plain `pip install torch` installs a version without GPU support. Pick the command for your system at [pytorch.org](https://pytorch.org/get-started/locally/), for example:
 
 ``` bash
 pip install torch --index-url https://download.pytorch.org/whl/cu126
+pip install "iit[local] @ git+https://github.com/hotakamaeda/iit.git"
 ```
 
-Then install iit with the parts you need:
-
-``` bash
-pip install "iit[local] @ git+https://github.com/hotakamaeda/iit.git"       # models on your own machine
-pip install "iit[api] @ git+https://github.com/hotakamaeda/iit.git"         # OpenAI-compatible APIs
-pip install "iit[bertscore] @ git+https://github.com/hotakamaeda/iit.git"   # BERTScore for item aggregation
-```
+If you start with the API install and later use a local model, iit tells you which command to run.
 
 4-bit and 8-bit model loading needs a CUDA GPU. Some models on Hugging Face require you to accept their license on the model page and log in with `hf auth login` before they can be downloaded.
 

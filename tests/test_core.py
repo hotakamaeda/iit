@@ -204,3 +204,15 @@ def test_validation_without_human_interpretations(capsys):
     capsys.readouterr()
     df = vi.item_agreement(items, j, "ELA", source="qwen", reference="human")
     assert df.empty and "No items have human" in capsys.readouterr().out
+
+
+def test_missing_local_packages_give_install_instructions():
+    import importlib.util
+    import pytest
+    if importlib.util.find_spec("torch") is None:
+        with pytest.raises(ImportError, match=r"iit\[local\]"):
+            iit.LocalLLM("any/model")
+    if importlib.util.find_spec("bert_score") is None:
+        from iit.similarity import BERTScoreJudge
+        with pytest.raises(ImportError, match=r"iit\[local\]"):
+            BERTScoreJudge()

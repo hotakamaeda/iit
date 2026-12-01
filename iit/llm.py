@@ -39,6 +39,8 @@ import re
 
 import numpy as np
 
+from .utils import missing_local
+
 
 
 class LogprobsUnavailable(Exception):
@@ -78,8 +80,11 @@ class LocalLLM:
 
     def __init__(self, model_id, bits=16, device=None, max_input_tokens=None, logprobs=True,
                  text_orders="separate"):
-        import torch
-        from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
+        try:
+            import torch
+            from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
+        except ImportError as e:
+            raise missing_local("LocalLLM", e) from None
 
         self.model_id = model_id
         self.logprobs = logprobs
