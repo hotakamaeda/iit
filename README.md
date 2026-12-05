@@ -130,9 +130,9 @@ pytest
 
 The tests use stand-in models, so they need no GPU, model downloads, or API key.
 
-## Citation
+## Citation (preprint)
 
-Citation information will be added when the paper is available.
+Maeda, H., & Lu, Y. (2026). Item Interpretation Theory: Constructing and validating text summaries of student performance [Preprint]. EdArXiv. https://doi.org/10.35542/osf.io/3utak_v1
 
 ## License
 
