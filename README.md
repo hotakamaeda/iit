@@ -130,6 +130,49 @@ pytest
 
 The tests use stand-in models, so they need no GPU, model downloads, or API key.
 
+## Future Research Topics
+
+We invite researchers to extend this work. IIT research requires little data, so many of these topics can be studied with modest resources.
+
+### Construction
+- Interpreting constructed response items
+- Designing items that leverage IIT
+- Controlling item order effects and item weighting in summarization
+- Optimizing summary length
+- Expressing uncertainty in summaries
+- Creating summaries with multimodal input and output
+- Summarizing a group of students
+- Detecting and revising low-quality item interpretations and summaries
+
+### Validation
+- Comparing LLM and human judgments in every LLM role
+- Inference for comparing multiple summaries
+- Discussing IIT in the context of other validity terms, such as construct, predictive, concurrent, convergent, and discriminant validity
+- Improving the efficiency of binary judgments
+- Methods for validation that do not rely on binary judgments
+- Addressing the LLM tendency in binary judgments to select item interpretations that say "correct" over "incorrect"
+- Exploring alternative LLMs
+- Standardizing the choice of *B* in binary judgments
+- Examining the stability of interpretations and summaries across LLMs
+- Detecting bias in interpretations and summaries across student groups
+
+### Relation to Measurement
+- Aligning summaries with scores and performance categories from measurement models
+- Creating summaries that include measurement scores embedded within
+- Examining the correspondence of item interpretations with item difficulty and discrimination
+- Revisiting the prediction of quantitative properties from text, with qualitative information as primary
+
+### Reporting and Use
+- Summary presentation design
+- Adapting a single summary for different audiences
+- Human review of summaries, including by lay audiences
+- Comparing the decisions users make from summaries, scores, and subscores
+- Evaluating the effect of summaries as formative feedback on student growth
+
+### Extensions
+- Applying IIT to fully personalized assessment
+- Applying IIT to psychological assessment of attitudes and aptitudes
+
 ## Citation (preprint)
 
 Maeda, H., & Lu, Y. (2026). Item Interpretation Theory: Constructing and validating text summaries of student performance [Preprint]. EdArXiv. https://doi.org/10.35542/osf.io/3utak_v1
